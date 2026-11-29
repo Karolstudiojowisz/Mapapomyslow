@@ -3684,3 +3684,27 @@ Dla Video Audit to gotowa rama sprzedażowa. Marki płacą za filmy i reklamy, a
 Dla Studio F to rozmowa z ich klientami z gastronomii: restauracja wydaje na reklamę w social media i nie wie, ile kosztuje ją jeden gość. Zaproponuj, żeby każda produkcja reklamy food kończyła się prostą tabelką po miesiącu: wydatek na promocję filmu, liczba rezerwacji z kodu albo linku, koszt jednej rezerwacji. To nie wymaga budowania aplikacji, wystarczy unikalny kod rabatowy w każdym filmie. Studio, które pokazuje zwrot, a nie tylko ładne kadry, łatwiej obroni stawkę.
 
 Taktyka dnia jest wprost o Twoim rzemiośle i warto jej użyć w sprzedaży ARTMAKESENSESTUDIO: "AI zrobi stronę i reklamy, nie zrobi Twojej twarzy" to gotowe hasło do oferty krótkich filmów z właścicielem firmy. Zrób jeden pakiet "właściciel przed kamerą": 4 krótkie wypowiedzi nagrane w jedną godzinę, z jedną ceną w Quote Builderze, i pokaż go na własnym przykładzie, nagrywając siebie. Dla Cosmic Cowboy to kontrapunkt: kanał w pełni generatywny zyska na krótkich materiałach zza kulis z prawdziwym autorem, bo to odróżnia go od tysięcy anonimowych kanałów z muzyką AI.
+
+
+---
+
+📅 GOOD MORNING - 29 listopada 2026
+
+💡 Aplikacja dla szkół tańca startujących w konkursach
+Rodziny tancerzy wydają tysiące dolarów w sezonie na konkursy, a całą logistyką żongluje szkoła tańca. Każdy konkurs ma własne zasady dotyczące muzyki, a jedna duża trasa konkursowa pobiera 30 dolarów dziennie za spóźnione przesłanie utworu. Pomysł: zacząć od muzyki. Aplikacja sprawdza każdy utwór i wysyła go do każdego konkursu w imieniu szkoły. Wrzucasz piosenki, wybierasz konkursy, a narzędzie oznacza, co zostanie odrzucone, zanim cokolwiek prześlesz. Kiedy szkoły już puszczają muzykę przez Ciebie, dokładasz edycję utworów, kalendarz sezonu i rozliczanie opłat. Skala: szkoły tańca w USA to rynek wart 5 miliardów dolarów, około 14 600 szkół. Szkoły konkursowe jeżdżą na 5 do 10 konkursów rocznie i każdy ma swój regulamin. Szkoły już płacą od 45 dolarów miesięcznie za oprogramowanie typu Jackrabbit czy DanceStudio-Pro, ale żadne nie obsługuje muzyki konkursowej. Cena 29 dolarów miesięcznie za szkołę i 1 na 10 szkół daje około 500 tysięcy dolarów rocznie, jeszcze przed edycją utworów i rozliczaniem opłat. Ten sam problem mają łyżwiarstwo figurowe i drużyny cheerleaderek, które też wysyłają muzykę według cudzych zasad.
+
+🛠️ Taktyka dnia: darmowy ruch na stronę z katalogów
+Ktoś zebrał darmową listę 3324 miejsc, w których można wpisać swój projekt, posortowaną według ruchu. Posortuj według ruchu i weź 20 najlepszych, które są darmowe i dają link typu dofollow (Google liczy taki link do Ciebie). Dodaj kilka katalogów pod to, co budujesz, np. katalogi narzędzi AI, aplikacji SaaS albo serwerów MCP. Napisz opis raz, przygotuj logo i 3 zrzuty ekranu i wklej to samo w każdy formularz. Każdy wpis przyprowadza ludzi, którzy już szukają takiego narzędzia, i podnosi stronę w Google. Gdy pojawisz się w wystarczająco wielu miejscach, ChatGPT zaczyna Cię wymieniać, gdy ktoś pyta o podobne narzędzie.
+
+📎 Dodatkowo: wstęp o projektowaniu firmowych gadżetów i darmowym edytorze haftu z GitHuba, który zamienia plik SVG na ściegi i zapisuje pliki czytane przez maszyny hafciarskie (pomysł na logo albo prezent świąteczny). Reszta to niedzielne życzenia i stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Pomysł dnia to oprogramowanie dla szkół tańca, ale jego mechanika jest Ci bliska: ktoś musi przygotować materiał według cudzego regulaminu technicznego i płaci karę, gdy plik zostanie odrzucony. W wideo dzieje się dokładnie to samo z formatami emisyjnymi i specyfikacjami platform reklamowych. Dla Studio F to konkretna pozycja do oferty: przy każdej reklamie food klient dostaje paczkę eksportów zgodnych ze specyfikacją każdego kanału (proporcje, długość, napisy, głośność, bezpieczne marginesy), sprawdzoną przed wysyłką. W Quote Builderze dodaj osobną pozycję "pakiet formatów pod kanały" z ceną za każdy dodatkowy kanał, bo to praca, którą klienci dziś biorą za darmo.
+
+Bliżej samego tańca leży szybki test dla ARTMAKESENSESTUDIO. Szkoły tańca startujące w konkursach potrzebują filmów z choreografii, nagrań do zgłoszeń i krótkich klipów dla rodziców. Napisz do 5 szkół tańca w Warszawie z jedną ofertą: nagranie i montaż 3 choreografii konkursowych w jedno popołudnie na sali, z gotowymi plikami pod zgłoszenia i krótkimi wersjami do social media. Rodzice tancerzy to grupa, która już wydaje dużo na sezon, więc pakiet łatwo podzielić na klasę.
+
+Dla Cosmic Cowboy to sygnał po stronie muzyki: tancerze, łyżwiarze i cheerleaderki stale szukają utworów o konkretnej długości i bez problemów z prawami. Generatywna muzyka w wersjach 1:30, 2:00 i 2:30, z jasną licencją do użytku na konkursach, to możliwa mała biblioteka do sprzedaży szkołom, niezależna od wyświetleń kanału.
+
+Taktyka dnia przyda się wprost przy Quote Builderze i Video Audit. Gdy strona kalkulatora będzie gotowa, przygotuj jeden opis, logo i 3 zrzuty ekranu i wpisz go do 20 darmowych katalogów narzędzi oraz kilku katalogów dla twórców i freelancerów wideo. Video Audit można w ten sam sposób dopisać do katalogów usług marketingowych. To jedno niedzielne popołudnie pracy, które daje linki na lata i zwiększa szansę, że ChatGPT wskaże Twoje narzędzie, gdy ktoś zapyta o kalkulator wycen wideo.
