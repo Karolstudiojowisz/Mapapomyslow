@@ -3708,3 +3708,29 @@ Bliżej samego tańca leży szybki test dla ARTMAKESENSESTUDIO. Szkoły tańca s
 Dla Cosmic Cowboy to sygnał po stronie muzyki: tancerze, łyżwiarze i cheerleaderki stale szukają utworów o konkretnej długości i bez problemów z prawami. Generatywna muzyka w wersjach 1:30, 2:00 i 2:30, z jasną licencją do użytku na konkursach, to możliwa mała biblioteka do sprzedaży szkołom, niezależna od wyświetleń kanału.
 
 Taktyka dnia przyda się wprost przy Quote Builderze i Video Audit. Gdy strona kalkulatora będzie gotowa, przygotuj jeden opis, logo i 3 zrzuty ekranu i wpisz go do 20 darmowych katalogów narzędzi oraz kilku katalogów dla twórców i freelancerów wideo. Video Audit można w ten sam sposób dopisać do katalogów usług marketingowych. To jedno niedzielne popołudnie pracy, które daje linki na lata i zwiększa szansę, że ChatGPT wskaże Twoje narzędzie, gdy ktoś zapyta o kalkulator wycen wideo.
+
+
+---
+
+📅 GOOD MORNING - 30 listopada 2026
+
+💡 Ratowanie rodzinnych zdjęć, zanim dom zostanie sprzedany
+Większość rodziców straciła już zdjęcia, których nie da się odzyskać (badanie SanDisk i OnePoll). Ponad połowa dzisiejszych sprzedających domy w USA to pokolenie baby boomers, więc wiele domów jest właśnie opróżnianych, a razem z nimi pudła odbitek, albumy, stare telefony i dyski. Pomysł: znaleźć każde miejsce, w którym rodzina trzyma zdjęcia, skopiować wszystko w jedno miejsce i uporządkować. Daty zostają nienaruszone, duplikaty znikają, a całość ląduje w albumach według lat. Skala: ludzie już płacą 299 dolarów osobie, która zbierze ich zdjęcia. Propozycja ceny to 499 dolarów za gospodarstwo domowe jako jednorazowy projekt (cenę trzeba testować). W internecie jest pełno pytań o dokładnie taką usługę.
+
+🌍 Trend: pokolenie Z wraca do galerii handlowych
+Młodzi chodzą po galeriach bez celu zakupowego i nazywają to "mallmaxxing". 1 na 3 dorosłych z pokolenia Z odwiedza galerię co tydzień bez planu zakupów. 73% wskazuje galerię jako ulubione miejsce spotkań ze znajomymi. 81% czuje się bardziej związanych z markami, które dają przestrzeń do spędzania czasu razem (dane Sunnie x Westfield Rise, Citizen Relations, Placer.ai). Co można zbudować: gry terenowe po całej galerii, wydarzenia z wymianą kolekcjonerskich rzeczy, rotacyjne kluby hobby albo platformę rezerwacji, która łączy niezależnych twórców doświadczeń z pustymi lokalami handlowymi.
+
+📎 Dodatkowo: wstęp o marce e-commerce, która umieściła 45-sekundową notatkę głosową od założyciela tuż nad przyciskiem zakupu. Odpowiada to na pytanie "dlaczego mam Ci zaufać?" dokładnie w chwili decyzji, a autor dodałby jeszcze krótkie wideo. Reszta to poniedziałkowe życzenia i stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Pomysł dnia to porządkowanie rodzinnych zdjęć, ale najbliżej Ciebie leży jego wersja wideo. W tych samych pudłach są kasety VHS, Hi8 i MiniDV, karty z aparatów i telefony z filmami, a z tym przeciętna rodzina zupełnie sobie nie radzi. ARTMAKESENSESTUDIO może zrobić z tego pakiet przedświąteczny: digitalizacja kaset, uporządkowanie plików według lat, czyszczenie obrazu i dźwięku z pomocą AI oraz jeden zmontowany film rodzinny na 10 do 15 minut, z muzyką. Cena jednorazowa za projekt, a nie za godzinę, w okolicach 1500 do 2500 zł zależnie od liczby kaset. Test na ten tydzień: jeden post i 10 wiadomości do znajomych z ofertą "film rodzinny pod choinkę", z terminem zgłoszeń do 12 grudnia.
+
+W Quote Builderze to dobry przykład do szablonu wyceny projektowej: stała cena pakietu plus dopłata za każdą kolejną godzinę materiału albo każdą kasetę. Ten sam układ "pakiet bazowy plus jednostka dodatkowa" sprawdzi się u freelancerów wideo przy wydarzeniach i reportażach.
+
+Trend z galeriami przekłada się na Studio F i markę food. Galerie znów są miejscem spotkań młodych, a strefy gastronomiczne korzystają z tego najbardziej. Przy kolejnym zleceniu dla klienta z food courtu albo sieci w galerii zaproponuj krótką serię "spotkajmy się w galerii", nagraną na miejscu z ludźmi, którzy przy stolikach spędzają czas razem, zamiast samego produktu na białym tle. W Video Audit dopisz pytanie, czy marka pokazuje miejsce i towarzystwo, a nie tylko jedzenie, bo 81% młodych wiąże się z markami, które dają przestrzeń do bycia razem.
+
+Wstęp o notatce głosowej założyciela nad przyciskiem zakupu to gotowy element dla Video Audit: 30 do 45 sekund wideo od właściciela marki na karcie produktu, nagrane prosto, bez reklamowego połysku. To mała usługa za stałą cenę, którą możesz sprzedawać sklepom internetowym przy okazji audytu, a w Quote Builderze osobna pozycja "wideo od założyciela na stronę produktu".
+
+Dla Cosmic Cowboy z dzisiejszego maila wynika jedno: rodzinne filmy z archiwum potrzebują spokojnej, nostalgicznej muzyki bez problemów z prawami. Kilka utworów generatywnych w nastroju "stare nagrania" możesz od razu wykorzystać w pakiecie rodzinnym i pokazać na kanale jako osobny cykl.
