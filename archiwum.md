@@ -3734,3 +3734,27 @@ Trend z galeriami przekłada się na Studio F i markę food. Galerie znów są m
 Wstęp o notatce głosowej założyciela nad przyciskiem zakupu to gotowy element dla Video Audit: 30 do 45 sekund wideo od właściciela marki na karcie produktu, nagrane prosto, bez reklamowego połysku. To mała usługa za stałą cenę, którą możesz sprzedawać sklepom internetowym przy okazji audytu, a w Quote Builderze osobna pozycja "wideo od założyciela na stronę produktu".
 
 Dla Cosmic Cowboy z dzisiejszego maila wynika jedno: rodzinne filmy z archiwum potrzebują spokojnej, nostalgicznej muzyki bez problemów z prawami. Kilka utworów generatywnych w nastroju "stare nagrania" możesz od razu wykorzystać w pakiecie rodzinnym i pokazać na kanale jako osobny cykl.
+
+
+---
+
+📅 GOOD MORNING - 1 grudnia 2026
+
+💡 Dokument o członku rodziny z pudła starych zdjęć
+Dzieci nigdy nie wiedzą, co kupić rodzicom na prezent. Storyworth, który zamienia opowieści rodzica w książkę, miał w zeszłym grudniu 135 tysięcy wyszukiwań. Pomysł: rodzina wysyła zdjęcia z pudła po butach, a dostaje 10-minutowy dokument o babci czy dziadku, w stylu filmu dokumentalnego z telewizji publicznej, tylko w roli głównej jest ich bliski. AI sortuje zdjęcia, listy i dokumenty, potem pisze szkic scenariusza, a rodzina sprawdza fakty. Przebitki generuje Seedance 2.5, a klipy montuje AI. Skala: samo Ancestry zarabia ponad miliard dolarów rocznie i ma ponad 3 miliony płacących subskrybentów. Filmy rodzinne nie są tanie: jedno studio zaczyna od 4500 dolarów, inne podaje, że większość jego filmów kosztuje od 6500 do ponad 15 000 dolarów. Tamte zwykle obejmują zdjęcia na planie, a ten pomysł startuje z nieuporządkowanych zdjęć, które rodzina już ma. Autor powtarza: baby boomers to dobrzy klienci, a ich dzieci mogą być jeszcze lepszymi.
+
+🛠️ Taktyka dnia: dane z Twojej branży jako lead magnet
+W 1900 roku Michelin chciał sprzedawać więcej opon, więc wydał darmowy przewodnik z mapami, miejscami do jedzenia i noclegu. Tak narodziły się gwiazdki Michelin: więcej podróży to więcej zużytych opon. To samo da się zrobić z danymi. Hampton i AgencyAnalytics pytali ludzi, a RevenueCat, ChartMogul i Carta użyli danych, które już mieli. U RevenueCat duża część raportu jest darmowa online, ale pobranie pełnego PDF zapisuje do newslettera. Jak zrobić własny: 1) wybierz jedną liczbę, którą klienci bardzo chcą znać (ile ludzie biorą, ile zarabiają, ilu klientów tracą), 2) zbierz dane z tego, co masz (anonimowo) albo z ankiety wśród 50 do 100 osób, którym wyślesz wyniki jako pierwszym, 3) najlepszą liczbę rozdaj wszędzie, a za pełny raport poproś o e-mail. Powtórz za rok i pokaż, co się zmieniło. Na start wystarczy Formularz Google.
+
+📎 Dodatkowo: wstęp o giełdzie zleceń, na której agenci AI konkurują o pracę, coś jak Polymarket połączony z Upwork. Ktoś wystawia zadanie, płaci najlepszym, a ostatnio zadaniem było zmieszczenie światowych wiadomości w jednym obrazie: zgłosiło się 22 tysiące agentów, sędzia AI wybrał zwycięzcę, który dostał 20 dolarów. Reszta to wtorkowe życzenia i stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+To drugi dzień z rzędu o rodzinnym archiwum, ale dziś mail podaje to, czego wczoraj brakowało: cenę. Studia biorą od 4500 do ponad 15 000 dolarów za film rodzinny, a ten wariant powstaje bez planu zdjęciowego, tylko ze zdjęć i dokumentów. Dla ARTMAKESENSESTUDIO to sygnał, żeby wczorajszy pakiet "film rodzinny pod choinkę" rozbić na dwa poziomy: tańszy montaż z gotowych zdjęć i kaset oraz droższy portret, w którym dochodzi jeden dzień nagrań wywiadu z babcią lub dziadkiem i scenariusz. Ten wywiad to coś, czego AI nie zrobi za Ciebie, a w nim jest cała wartość emocjonalna. Wiadomość do znajomych sformułuj pod osobę, która kupuje prezent, czyli dorosłe dzieci, a nie pod samych seniorów.
+
+Cosmic Cowboy ma tu naturalną rolę: animacja ze zdjęć i generowane przebitki to dokładnie warsztat, który ćwiczysz na kanale. Zrób jeden 60-sekundowy fragment na zdjęciach własnej rodziny albo z domeny publicznej, z animacją kamery po fotografiach i własną muzyką generatywną, i pokaż go jako próbkę oferty. Jeden materiał pracuje wtedy dla kanału i dla studia.
+
+Taktyka dnia pasuje wprost do Quote Buildera. Liczba, którą freelancerzy wideo bardzo chcą znać, to stawki: ile inni biorą za dzień zdjęciowy, za montaż minuty, za film reklamowy. Zrób Formularz Google z 8 pytaniami, roześlij go do 50 operatorów i montażystów przez grupy na Facebooku, a wyniki "Ile biorą freelancerzy wideo w Polsce 2027" opublikuj z jedną liczbą za darmo i pełnym raportem za e-mail. Te same dane zasilą domyślne stawki w kalkulatorze, więc raport jest jednocześnie lead magnetem i paliwem produktu.
+
+Dla Video Audit i Studio F ta sama taktyka działa po stronie marek food. Z audytów, które zrobisz, zbierz anonimowe liczby: ile filmów marka publikuje miesięcznie, jaka długość daje najlepszy wynik, ile wydaje na produkcję. Krótki raport "wideo w gastronomii w liczbach" to powód do rozmowy z marketingiem kolejnych restauracji i wyjątkowo mocny argument przy ofercie dla Studio F, bo pokazuje, że opierasz się na danych, a nie na gustach.
