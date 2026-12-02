@@ -3758,3 +3758,29 @@ Cosmic Cowboy ma tu naturalną rolę: animacja ze zdjęć i generowane przebitki
 Taktyka dnia pasuje wprost do Quote Buildera. Liczba, którą freelancerzy wideo bardzo chcą znać, to stawki: ile inni biorą za dzień zdjęciowy, za montaż minuty, za film reklamowy. Zrób Formularz Google z 8 pytaniami, roześlij go do 50 operatorów i montażystów przez grupy na Facebooku, a wyniki "Ile biorą freelancerzy wideo w Polsce 2027" opublikuj z jedną liczbą za darmo i pełnym raportem za e-mail. Te same dane zasilą domyślne stawki w kalkulatorze, więc raport jest jednocześnie lead magnetem i paliwem produktu.
 
 Dla Video Audit i Studio F ta sama taktyka działa po stronie marek food. Z audytów, które zrobisz, zbierz anonimowe liczby: ile filmów marka publikuje miesięcznie, jaka długość daje najlepszy wynik, ile wydaje na produkcję. Krótki raport "wideo w gastronomii w liczbach" to powód do rozmowy z marketingiem kolejnych restauracji i wyjątkowo mocny argument przy ofercie dla Studio F, bo pokazuje, że opierasz się na danych, a nie na gustach.
+
+
+---
+
+📅 GOOD MORNING - 2 grudnia 2026
+
+💡 Zamawianie obiadu z wyprzedzeniem pod harmonogram turnieju dziecka
+Rodziny spędzają całe wiosenne weekendy na wyjazdowych turniejach, a plan jedzenia to wciąż budka z przekąskami i kolejka. Rodzice i tak wyszukują te wydarzenia i przez cały dzień sprawdzają harmonogram, więc strona wydarzenia to miejsce na przycisk zakupu jedzenia. Pomysł: dyrektor turnieju dodaje przycisk jedzenia do strony wydarzenia, a rodzic wybiera posiłek i godzinę odbioru, która mieści się między meczami. Coś jak zamawianie z wyprzedzeniem w aplikacji kawiarni, tylko zbudowane wokół drabinki rozgrywek. Sprzedawcy dostają opłacone z góry zamówienia rozłożone na cały dzień zamiast jednego szczytu w południe, a gdy mecz się przeciąga, godzina odbioru przesuwa się razem z nim. Dyrektorzy biorą prowizję od każdego posiłku i nikt nie musi kupować kolejnego hot doga za 5 dolarów. Skala: osoby podróżujące w USA na zawody sportowe wydały w 2025 roku 60,1 mld dolarów. Co roku odbywa się około 40 tysięcy młodzieżowych turniejów baseballa i softballa, a większość prowadzą mali, niezależni organizatorzy (Sports Planning Guide).
+
+🌍 Trend: firmy AI wysyłają inżynierów, żeby siedzieli u klientów
+Microsoft założył osobną firmę, która umieszcza inżynierów AI u klientów. Anthropic otworzył akademię, która uczy ludzi wdrażać Claude we własnych firmach. OpenAI zatrudnia inżynierów, którzy siedzą w kancelariach prawnych i budują im narzędzia. Autor mocno wierzy w inżynierów wdrożeniowych (forward deployed engineers): najmądrzejsze AI na świecie wciąż potrzebuje człowieka, który przyjdzie do biura i je podłączy, jak ekipa serwisowa od AI. Większość z nich trafia do dużych firm, a 12-osobowa firma potrzebuje tej samej uwagi. Rada: jako wdrożeniowiec dla małych firm wybierz jedną niszę i zacznij prowadzić warsztaty w ich salach konferencyjnych. Jeśli wytrwasz, zbudujesz biznes na ponad milion dolarów rocznie.
+
+📎 Dodatkowo: wstęp o tweetach sprzed ponad 7 lat, które wciąż są aktualne. Autor chciałby miejsca w internecie, gdzie jest tylko treść, która przetrwała próbę czasu, wybierana według jakości, bo najlepsze pomysły giną w przewijaniu. To według niego dobry pomysł na startup dla X i YouTube: kuratorstwo jako usługa będzie miało swój moment w 2027 roku, bo sygnał liczy się bardziej niż kiedykolwiek. Reszta to środowe życzenia i stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Pomysł dnia jest aplikacją dla organizatorów turniejów, więc sam w sobie leży daleko od Twojego warsztatu, ale jego mechanika jest bardzo bliska Studio F. Sprzedawca jedzenia na wydarzeniu nie walczy o smak, tylko o moment: rodzic decyduje w 10 minut przerwy między meczami. Dla marek food, z którymi pracuje Studio F, to podpowiedź do nowego formatu: krótkie, pionowe filmy "zamów teraz, odbierz o 12:40", pokazujące gotowy zestaw w ręku i szybki odbiór, a nie apetyczne zbliżenia na białym tle. Przy najbliższej realizacji dla sieci z food truckami albo cateringiem eventowym zaproponuj jeden taki klip jako test i porównaj z klasycznym spotem.
+
+W Video Audit dopisz pytanie o miejsce decyzji: czy marka ma wideo tam, gdzie klient naciska "kup", czyli na stronie zamówienia, w aplikacji, na stronie wydarzenia. Mail mówi wprost, że przycisk trafia tam, gdzie ludzie i tak patrzą cały dzień. Większość lokali ma filmy na Instagramie, a na stronie zamówień tylko zdjęcie. To konkretna rekomendacja z audytu, którą łatwo wycenić jako osobne zlecenie.
+
+Trend o inżynierach wdrożeniowych to najmocniejszy punkt dnia dla ARTMAKESENSESTUDIO. Masz już to, czego szuka mała firma: umiesz wdrożyć AI do wideo w praktyce (montaż, retusz, generowane przebitki). Wersja dla Ciebie to "wdrożeniowiec AI do wideo" dla małych firm food: półdniowy warsztat w lokalu klienta, na którym ustawiasz zespołowi prosty przepływ od nagrania telefonem do gotowej rolki z pomocą AI, plus miesięczne wsparcie. Nisza jest jedna i wąska, dokładnie jak radzi autor. Test: napisz ofertę na jedną stronę i wyślij ją do 5 lokali, które znasz przez Studio F lub własne realizacje.
+
+Quote Builder powinien to od razu obsłużyć: pozycja "warsztat wdrożeniowy" z ceną stałą za pół dnia i dopłatą za każdego kolejnego uczestnika oraz opcjonalny abonament wsparcia. Freelancerzy wideo coraz częściej sprzedają wiedzę, a nie tylko godziny montażu, więc szablon wyceny warsztatu wyróżni kalkulator na tle zwykłych cenników.
+
+Wstęp o kuratorstwie pasuje do Cosmic Cowboy. Zamiast tylko publikować nowe utwory, zrób cykl "ponadczasowe", w którym co miesiąc wybierasz najlepsze fragmenty z archiwum kanału i z domeny publicznej, łączysz je w jeden dłuższy, starannie dobrany materiał i opisujesz, dlaczego wytrzymał próbę czasu. To tani w produkcji format, który buduje wizerunek kanału jako miejsca z sygnałem, a nie z szumem.
