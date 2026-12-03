@@ -3784,3 +3784,31 @@ Trend o inżynierach wdrożeniowych to najmocniejszy punkt dnia dla ARTMAKESENSE
 Quote Builder powinien to od razu obsłużyć: pozycja "warsztat wdrożeniowy" z ceną stałą za pół dnia i dopłatą za każdego kolejnego uczestnika oraz opcjonalny abonament wsparcia. Freelancerzy wideo coraz częściej sprzedają wiedzę, a nie tylko godziny montażu, więc szablon wyceny warsztatu wyróżni kalkulator na tle zwykłych cenników.
 
 Wstęp o kuratorstwie pasuje do Cosmic Cowboy. Zamiast tylko publikować nowe utwory, zrób cykl "ponadczasowe", w którym co miesiąc wybierasz najlepsze fragmenty z archiwum kanału i z domeny publicznej, łączysz je w jeden dłuższy, starannie dobrany materiał i opisujesz, dlaczego wytrzymał próbę czasu. To tani w produkcji format, który buduje wizerunek kanału jako miejsca z sygnałem, a nie z szumem.
+
+
+---
+
+📅 GOOD MORNING - 3 grudnia 2026
+
+💡 Sprawdzarka zestawów dla sprzedawców na Amazonie
+61% tego, co sprzedaje się na Amazonie, pochodzi od niezależnych sprzedawców, a nie od samych marek. Wielu z nich robi zestawy: kupują produkty osobno, na przykład szampon jednej marki i odżywkę innej, pakują je razem i sprzedają jako jedną ofertę. Dlaczego teraz: 11 stycznia Amazon zmienia zasady. Większość zestawów będzie musiała być pakowana przez samą markę, albo sprzedawca potrzebuje listu od marki, żeby oferta pozostała aktywna. To 39 dni od dziś (dane: raport kwartalny Amazona za Q3 2026 i ogłoszenie Amazona o zestawach). Pomysł: narzędzie, które mówi sprzedawcy, czy jego zestawy są bezpieczne, pisze list do marki i przeprowadza go przez kwalifikację przed 11 stycznia. 1) wgrywasz swoje zestawy, 2) widzisz, które są bezpieczne, a które zostaną wyłączone, 3) dla zagrożonych narzędzie pisze list do marki za Ciebie. Autor lubi problemy z terminem: każdy dzień bez rozwiązania przybliża moment, w którym ktoś za nie zapłaci.
+
+🌍 Trend: odtwarzanie prawdziwego świata w internecie
+Autor coraz częściej widzi, jak ludzie odbudowują prawdziwy świat online (pewnie pod wpływem GTA 6). Jeden twórca odtworzył całe Toronto jako darmową grę w przeglądarce, w której latasz jako gołąb. Isometric NYC pokazuje Nowy Jork jak w SimCity. World Labs zamienia kilka zdjęć w trójwymiarowy świat, po którym można chodzić. Teraz wyobraź sobie, że takie mapy coś robią: przewodnik, w którym kliknięcie restauracji rezerwuje stolik, wersja Twojego miasta z lat 80., dzielnica handlowa, w której każda witryna to prawdziwy lokalny biznes. Mapy były świetną zabawą w dzieciństwie i ludzie znowu się nimi bawią.
+
+📎 Dodatkowo: wstęp o modelu Gemini 4 Neon, który zdaniem autora jest niedoceniany. Google wypuścił go 2 tygodnie temu, a jego udział w kodowaniu w T3 Code wzrósł z 1% do 15%, prawie w całości kosztem Claude. Sześć pomysłów od founderów: ustaw go jako domyślny model zespołu (Replit przeniósł wszystkich), wskaż mu najwolniejszy kod (DHH skrócił czas startu o połowę), daj mu najtrudniejszą matematykę jak modele cenowe i analizę danych, podmień go pod funkcjami AI w produkcie i porównaj koszt z jakością (Perplexity przepuściło przez niego 120 mld tokenów), używaj go przez tydzień jako głównego narzędzia, zbuduj na nim weekendowy projekt. Reszta to zachęta na koniec roku i stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Pomysł dnia to narzędzie dla sprzedawców na Amazonie, więc sam produkt leży daleko od Twojego warsztatu. Warto jednak zabrać z niego mechanikę: zmiana zasad z konkretną datą to gotowy powód, żeby klient zapłacił teraz, a nie "kiedyś". Dla Video Audit oznacza to, że ofertę najlepiej podpinać pod terminy, które marka i tak ma przed sobą: start sezonu, nowe menu, zmiana formatów na platformie. Zamiast "zróbmy przegląd Twojego wideo" pisz "zanim wejdzie nowe menu 1 lutego, sprawdźmy, które filmy przestaną działać". Ten sam schemat co w mailu: wgrywasz materiały, widzisz, co jest bezpieczne, a co do wymiany, i dostajesz gotową listę poprawek.
+
+Dla Studio F ta sama logika działa przy kalendarzu klientów food. Zrób w styczniu prostą listę terminów branżowych na 2027 rok (walentynki, Wielkanoc, sezon grillowy, powrót do szkoły) i przy każdym zaproponuj jeden format wideo z datą graniczną zamówienia. Klient, który widzi "żeby zdążyć na Wielkanoc, zdjęcia muszą być do 10 marca", decyduje szybciej niż klient, który dostaje ogólną ofertę.
+
+Quote Builder może wykorzystać to od razu: dodaj w wycenie pole "termin publikacji" i automatycznie licz od niego datę ostatniej akceptacji oferty oraz dopłatę za tryb ekspresowy, gdy do terminu zostało mniej niż na przykład 10 dni roboczych. To mała funkcja, która zamienia termin klienta w argument sprzedażowy freelancera.
+
+Trend o odtwarzaniu świata online jest najbliżej Cosmic Cowboy. World Labs i podobne narzędzia z kilku zdjęć robią przestrzeń 3D, po której da się przelecieć kamerą. Test na najbliższy odcinek: weź 5 do 10 zdjęć jednego miejsca, z którym kojarzy Ci się dany utwór, zamień je w scenę 3D i zrób jeden powolny przelot kamery pod muzykę generatywną. Jeśli zadziała, masz powtarzalny format "muzyczne podróże po miejscach", który dobrze wygląda na YouTube i w pionie.
+
+Dla ARTMAKESENSESTUDIO pomysł z mapą, w której każda witryna to prawdziwy lokal, to podpowiedź do oferty dla małych firm food: krótki przelot kamery przez wnętrze lokalu zrobiony ze zdjęć zamiast pełnego dnia zdjęciowego. Tańsze w produkcji, nowe w odbiorze, dobre jako dodatek do zwykłej sesji, wycenione jako osobna pozycja.
+
+Wstęp o Gemini 4 Neon dotyczy Twojej nauki budowania aplikacji. Rada "używaj przez tydzień i zobacz, czy zostanie" jest prosta do sprawdzenia przy Quote Builderze: zrób jedną małą funkcję w dwóch modelach i porównaj, który szybciej doprowadził Cię do działającej wersji.
