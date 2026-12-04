@@ -3812,3 +3812,29 @@ Trend o odtwarzaniu świata online jest najbliżej Cosmic Cowboy. World Labs i p
 Dla ARTMAKESENSESTUDIO pomysł z mapą, w której każda witryna to prawdziwy lokal, to podpowiedź do oferty dla małych firm food: krótki przelot kamery przez wnętrze lokalu zrobiony ze zdjęć zamiast pełnego dnia zdjęciowego. Tańsze w produkcji, nowe w odbiorze, dobre jako dodatek do zwykłej sesji, wycenione jako osobna pozycja.
 
 Wstęp o Gemini 4 Neon dotyczy Twojej nauki budowania aplikacji. Rada "używaj przez tydzień i zobacz, czy zostanie" jest prosta do sprawdzenia przy Quote Builderze: zrób jedną małą funkcję w dwóch modelach i porównaj, który szybciej doprowadził Cię do działającej wersji.
+
+
+---
+
+📅 GOOD MORNING - 4 grudnia 2026
+
+💡 Ratunek dla aplikacji odrzuconych przez Meta (agent jako usługa)
+Przegląd aplikacji w Meta trwa bardzo długo, czasem nawet 20 dni, a jedno odrzucenie oznacza powrót na koniec kolejki. Dlaczego teraz: WhatsApp to po cichu ogromny biznes, a każda aplikacja, która się do niego podłącza, czeka w tej samej kolejce Meta. Powody odrzuceń są drobne i głupie, najczęstszy to film demonstracyjny, który nie pokazuje danej funkcji. Jedna firma od chatbotów już płaci freelancerowi za przeprowadzenie jej przez przegląd. Pomysł: przesyłasz maila z odrzuceniem i dostajesz listę poprawek plus wersję do uruchomienia przez Twojego agenta. Narzędzie jest wytrenowane na dokładnie takich odrzuceniach i każda poprawka uczy je czegoś nowego, więc następna idzie szybciej. Opłata jednorazowa za każdy ratunek. Start od WhatsApp Business, Messengera i uprawnień reklamowych, a ten sam schemat działa wszędzie, gdzie aplikacja czeka na akceptację, na przykład w TikToku czy Shopify.
+
+🛠️ Narzędzie dnia: licznik odwiedzin, który pokazuje, kto czyta Twoją stronę
+Tracker odwiedzin na czasy AI pokazuje osobę i jej firmę na Twojej stronie, a także moment, w którym zagląda ChatGPT, Claude albo Perplexity, z możliwością odtworzenia każdej sesji. Skrót klawiszowy na dowolnej podstronie pokazuje, kto ją czytał. Gdy stronę otwiera inwestor, przychodzi powiadomienie na Slacku z jego nazwiskiem. Podgląd agentów AI jest darmowy, ustalenie ludzi za wizytą kosztuje kilka tokenów za każdą. Autor uważa, że wiedza o tym, który agent odwiedza stronę i skąd przyszedł, wkrótce będzie standardem jak dziś analityka.
+
+📎 Dodatkowo: wstęp o kawiarniach naprawczych (repair cafe), czyli darmowych wydarzeniach, na których wolontariusze naprawiają zepsute rzeczy. Istnieje darmowa baza 619 873 napraw: co się zepsuło, jakiej marki, czy udało się naprawić i dlaczego nie. Jeśli sprzedajesz części, drukujesz 3D albo robisz produkty fizyczne, popołudnie w tym arkuszu może dać kilka dobrych pomysłów. Reszta to piątkowe zaproszenie na weekend majsterkowania i stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Najciekawsze w pomyśle dnia jest zdanie, które łatwo przeoczyć: najczęstszy powód odrzucenia aplikacji to film demonstracyjny, który nie pokazuje funkcji. To jest problem wideo, a nie problem kodu. Dla ARTMAKESENSESTUDIO to wąska, techniczna usługa: "film do przeglądu Meta", nagranie ekranu z czytelnym pokazaniem każdego uprawnienia, krok po kroku, z napisami, zgodne z wytycznymi platformy. Klientem są małe software house'y i firmy od chatbotów, które tracą 20 dni na każde odrzucenie, więc cena może być wysoka w stosunku do pracy. Test: przeczytaj wytyczne Meta dla filmów do przeglądu, przygotuj jednostronicową ofertę z ceną stałą i napisz do 3 agencji robiących integracje z WhatsApp.
+
+Quote Builder powinien mieć na to gotowy szablon: "film demonstracyjny aplikacji" z pozycjami za liczbę pokazanych funkcji, wersję językową i bezpłatną poprawkę po odrzuceniu. Ostatnia pozycja to dokładnie ta obietnica, za którą klient z pomysłu dnia płaci: przejdziesz przegląd albo poprawiam.
+
+Dla Video Audit pomysł podsuwa format sprzedaży: "prześlij mi, co poszło nie tak, dostaniesz listę poprawek". Zamiast ogólnego audytu zaproponuj markom wersję ratunkową, na przykład "reklama odrzucona albo wyłączona przez Meta? Wyślij powiadomienie, w 48 godzin dostaniesz listę zmian w filmie". Studio F prowadzi reklamy food, gdzie odrzucenia za tekst na obrazie czy obietnice zdarzają się często, więc to dobre miejsce, żeby zebrać pierwsze przypadki i spisać własną listę typowych powodów.
+
+Narzędzie dnia przyda się na stronie ARTMAKESENSESTUDIO i przy Video Audit: jeśli wiesz, że marka z Twojej listy otworzyła stronę z ofertą, możesz napisać do niej tego samego dnia, a nie zimnym mailem za miesiąc. Dla Quote Buildera warto sprawdzić drugą funkcję, czyli wizyty agentów AI: jeśli ChatGPT czy Perplexity czytają Twoją stronę z cennikiem, opisy pakietów muszą być jasne także dla nich, bo to one coraz częściej polecają freelancerów.
+
+Wstęp o bazie napraw pasuje do Cosmic Cowboy jako materiał na odcinek: dane o tym, co się psuje i dlaczego, to gotowy scenariusz do animacji o przedmiotach, które dostają drugie życie, z muzyką generatywną w tle.
