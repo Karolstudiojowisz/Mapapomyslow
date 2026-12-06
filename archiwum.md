@@ -3838,3 +3838,53 @@ Dla Video Audit pomysł podsuwa format sprzedaży: "prześlij mi, co poszło nie
 Narzędzie dnia przyda się na stronie ARTMAKESENSESTUDIO i przy Video Audit: jeśli wiesz, że marka z Twojej listy otworzyła stronę z ofertą, możesz napisać do niej tego samego dnia, a nie zimnym mailem za miesiąc. Dla Quote Buildera warto sprawdzić drugą funkcję, czyli wizyty agentów AI: jeśli ChatGPT czy Perplexity czytają Twoją stronę z cennikiem, opisy pakietów muszą być jasne także dla nich, bo to one coraz częściej polecają freelancerów.
 
 Wstęp o bazie napraw pasuje do Cosmic Cowboy jako materiał na odcinek: dane o tym, co się psuje i dlaczego, to gotowy scenariusz do animacji o przedmiotach, które dostają drugie życie, z muzyką generatywną w tle.
+
+
+---
+
+📅 GOOD MORNING - 5 grudnia 2026
+
+💡 Automatyczne filmy z najlepszymi akcjami dla klubów siatkówki
+Tylko 1 na 25 licealnych siatkarzy trafia do drużyny uczelnianej, więc każda rodzina chce filmu z najlepszymi akcjami, który przyciągnie uwagę trenerów. Dlaczego teraz: rodzice już płacą Hudl 299 dolarów rocznie za plan rekrutacyjny, osobno za każdego zawodnika. Pomysł: klub raz wgrywa nagrania meczów, a oprogramowanie tnie osobny film z akcjami dla każdej zawodniczki i każda rodzina dostaje link do wysłania trenerom uczelni. Jedna ekipa filmowa dla całego klubu zamiast jednej na każde dziecko. Rynek młodzieżowego sportu szacowany w temacie maila na 5 mln dolarów dla tej niszy. Start w pojedynkę: siatkówka dziewcząt i jeden klub, potem każdy inny sport szkolny.
+
+🛠️ Taktyka dnia: formaty na LinkedIn, które wygrały w listopadzie
+Wybierz jeden format, uzupełnij luki i opublikuj w tym tygodniu. Lista: "N rzeczy, które dają [wynik], w rankingu". Pod prąd: "Wszyscy mówią [przekonanie]. Uważam, że to błąd". Przed i po: "Ta [rzecz] przeszła od [przed] do [po]". Plik do skopiowania: "Zrobiłem [N] [szablonów]. Napisz [SŁOWO] w komentarzu, a wyślę". Sześć kolejnych formatów jest w wątku Willa Nelsona.
+
+📎 Dodatkowo: wstęp o tym, że Sequoia włożyła 43 mln dolarów w Rangeview, startup prowadzący odlewnie metalu. Odlewnie wlewają gorący metal do form i robią z tego części, od hydrantów po silniki odrzutowe. W 1955 roku w USA było ich 6 150, dziś około 1 750, więc zamówienie części potrafi trwać miesiące. Rangeview drukuje formy w 3D i skraca czekanie do tygodni. Kapitał wraca do fabryk. Reszta to życzenia na weekend i stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+To pomysł z samego środka Twojej branży: montaż najlepszych akcji to praca, którą znasz od strony warsztatu, a model "jedna ekipa dla całego klubu" to po prostu Twoja usługa sprzedana hurtem. Dla ARTMAKESENSESTUDIO lokalna wersja nie wymaga oprogramowania: klub siatkówki, koszykówki albo akademia piłkarska w Twojej okolicy, jeden dzień zdjęć na turnieju, potem pakiet krótkich filmów dla każdego zawodnika z płatnością od rodzica albo od klubu. Rodzic płaci za szansę dziecka, więc to zakup emocjonalny, a nie budżetowy. Test: zadzwoń do jednego klubu młodzieżowego i zaproponuj nagranie najbliższego turnieju z ceną za zawodnika, na przykład 150 zł za film, przy minimum 10 rodzinach.
+
+Quote Builder dostaje stąd nowy typ wyceny: cena za osobę zamiast ceny za dzień. Szablon "wydarzenie z wieloma uczestnikami" liczy koszt dnia zdjęć, dzieli go na liczbę zamówionych filmów i pokazuje próg, od którego zlecenie się opłaca. Ten sam mechanizm pasuje do szkół tańca, turniejów e-sportowych i zawodów jeździeckich.
+
+Dla Cosmic Cowboy pomysł pokazuje kierunek automatyzacji: jeśli oprogramowanie umie wyciąć z długiego meczu najlepsze akcje, to podobny przebieg można zastosować do długich sesji generatywnej muzyki z animacją i automatycznie wycinać z nich krótkie klipy na Shorts i Reels. Jedno długie nagranie, kilkanaście krótkich materiałów.
+
+Taktyka dnia przyda się ARTMAKESENSESTUDIO i Video Audit od razu. Format "przed i po" to gotowy post o reklamie food: kadr z pierwszej wersji dla Studio F obok wersji finalnej i jedno zdanie, co zmieniło wynik. Format "plik do skopiowania" to lead magnet dla Video Audit: "Zrobiłem 7 pytań, którymi sprawdzam wideo marki. Napisz AUDYT, a wyślę". Każdy komentarz to kontakt do marki, która myśli o swoim wideo.
+
+Wstęp o odlewniach to sygnał, że przemysł znowu przyciąga pieniądze, a firmy produkcyjne rzadko mają dobre filmy pokazujące halę i proces. To nisza dla ARTMAKESENSESTUDIO obok food: te same umiejętności pokazywania produktu w ruchu, mniej konkurencji.
+
+
+---
+
+📅 GOOD MORNING - 6 grudnia 2026
+
+💡 Przycisk natychmiastowej wyceny dla warsztatów robiących części na zamówienie
+Części na zamówienie zamawia się dziś jak pizzę. Dlaczego teraz: dwóch na trzech kupujących wolałoby pominąć rozmowę z handlowcem, a inwestorzy wkładają pieniądze w automatyczne wyceny dla fabryk. Warsztat, który pokazuje cenę od razu, ma dużą przewagę nad tym, który pisze "odezwiemy się". Pieniądze lubią szybkość. Pomysł: przycisk natychmiastowej ceny, który warsztat dodaje na własną stronę, czyli Xometry jako usługa. Start od jednego produktu podpiętego pod obecne oprogramowanie warsztatu, tak żeby kupujący widział cenę w kilka sekund. Szybki start: 1) weź 90 dni zapytań ofertowych warsztatu i sprawdź, ile z nich da się wycenić według jasnych reguł, 2) zamień te reguły w prosty formularz ceny w narzędziu AI do budowy aplikacji, 3) osadź formularz na stronie warsztatu, a nietypowe zapytania wysyłaj mailem do kosztorysanta. Do szukania klientów: Exa, baza 235 088 firm z kontaktami. Rynek z tematu maila: 275 mld dolarów.
+
+🌍 Trend: życie offline wraca wszędzie
+Nawet Meta buduje aplikację, która ma oderwać ludzi od telefonu. IRL pokazuje, co robić w okolicy w tym tygodniu: quizy w pubie, wymiany roślin, salsa dla początkujących. Widzisz, którzy znajomi idą, kupujesz bilet i idziesz. Premiera 27 kwietnia. The Offline Club organizuje kolacje bez telefonów w miastach na całym świecie. Unplugged wynajmuje domki ze skrytką na telefon i aparatem natychmiastowym. Kanso sprzedaje członkostwo oparte na wieczorach offline. Kiedyś argumentem sprzedażowym było darmowe Wi-Fi, dziś skrytka na telefon.
+
+📎 Dodatkowo: wstęp o tym, że Best Buy ogłosił na konferencji wynikowej powrót sprzedaży DVD. Kilka lat temu zdjął je z półek, a kolekcjonerzy znowu kupują płyty 4K. Autor pyta, czy oprogramowanie też wróci na płytach i czy płyta CD może być gadżetem dla Twojego biznesu. Nostalgia wraca. Reszta to niedzielna zachęta, żeby przed nowym tygodniem wypuścić jedną małą rzecz, i stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+To jest dosłownie teza Quote Buildera, tylko w innej branży: kupujący nie chce czekać na ofertę, a ten, kto pokaże cenę pierwszy, wygrywa. Najcenniejszy jest szybki start, bo przekłada się jeden do jednego. Weź swoje wyceny z ostatnich 90 dni dla ARTMAKESENSESTUDIO i Studio F, sprawdź, ile z nich dało się policzyć według stałych reguł (dzień zdjęć, liczba wersji, montaż, kolor, dźwięk), a ile wymagało rozmowy. Jeśli większość pasuje do reguł, masz dowód, że Quote Builder ma sens, i gotowe stawki do pierwszej wersji. Nietypowe zlecenia idą do "kosztorysanta", czyli do Ciebie, dokładnie jak w pomyśle.
+
+Druga lekcja dla Quote Buildera to sposób sprzedaży: nie samodzielna aplikacja, tylko przycisk osadzany na stronie freelancera. Klient wchodzi na stronę operatora, wybiera rodzaj filmu i widzi widełki od razu. To mocniejszy argument niż "kalkulator dla Ciebie", bo freelancer płaci za szybsze zamykanie zleceń, a nie za narzędzie. Na start zrób taki przycisk na stronie ARTMAKESENSESTUDIO dla jednego produktu, na przykład pakietu filmów do social media dla lokalu gastronomicznego.
+
+Dla Video Audit pomysł podsuwa wersję z ceną od ręki: na stronie trzy pytania (ile filmów, gdzie publikowane, jaki cel) i od razu cena audytu. Mniej maili, szybsza decyzja.
+
+Trend offline to dobra wiadomość dla ARTMAKESENSESTUDIO i Studio F: wydarzenia na żywo, kolacje bez telefonów i wieczory tematyczne potrzebują filmów, które pokażą atmosferę i sprzedadzą następną edycję. Restauracje z portfela Studio F mogą organizować takie wieczory, a Ty dostarczasz krótkie relacje jako stały pakiet. Wstęp o powrocie płyt pasuje do Cosmic Cowboy: limitowana płyta albo winyl z muzyką generatywną i okładką z animacji to fizyczny gadżet dla najwierniejszych widzów, testowany jako przedsprzedaż przed jakąkolwiek produkcją.
