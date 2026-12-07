@@ -3888,3 +3888,27 @@ Druga lekcja dla Quote Buildera to sposób sprzedaży: nie samodzielna aplikacja
 Dla Video Audit pomysł podsuwa wersję z ceną od ręki: na stronie trzy pytania (ile filmów, gdzie publikowane, jaki cel) i od razu cena audytu. Mniej maili, szybsza decyzja.
 
 Trend offline to dobra wiadomość dla ARTMAKESENSESTUDIO i Studio F: wydarzenia na żywo, kolacje bez telefonów i wieczory tematyczne potrzebują filmów, które pokażą atmosferę i sprzedadzą następną edycję. Restauracje z portfela Studio F mogą organizować takie wieczory, a Ty dostarczasz krótkie relacje jako stały pakiet. Wstęp o powrocie płyt pasuje do Cosmic Cowboy: limitowana płyta albo winyl z muzyką generatywną i okładką z animacji to fizyczny gadżet dla najwierniejszych widzów, testowany jako przedsprzedaż przed jakąkolwiek produkcją.
+
+
+---
+
+📅 GOOD MORNING - 7 grudnia 2026
+
+💡 Sprawdzarka "czy się zmieści" dla dostaw mebli
+Kanapa za 3 000 dolarów jedzie przez całe miasto i utyka na klatce schodowej albo zostaje odesłana spod drzwi, bo budynek nie dostał formularza ubezpieczenia. Pomysł: pomocnik dla kupującego, który przed zakupem sprawdza, czy mebel wejdzie do mieszkania. Wpisujesz adres i wybraną kanapę, a narzędzie sprawdza drzwi, windę, ciasne zakręty i to, czego wymaga budynek, żeby wpuścić ciężarówkę. Jeśli czegoś brakuje, od rezerwacji windy po formularz ubezpieczenia, samo to załatwia. Dlaczego teraz: w 2024 roku w USA oddano najwięcej nowych mieszkań od 1974 roku, czyli mnóstwo kanap jedzie windami. Jeden sklep meblowy w Minnesocie już dolicza 100 dolarów, gdy budynek żąda potwierdzenia ubezpieczenia. Nudne, konkretne i ktoś już jest tym zirytowany, czyli ulubiony typ pomysłu autora.
+
+🛠️ Taktyka dnia: dane z całego internetu w odpowiedziach tak albo nie
+Exa wypuściła Exa Decisions: wyszukiwanie i odpowiedź w jednym zapytaniu. Autor zna dwóch członków IdeaBrowser, których firmy to w praktyce nakładki na Exa: jedna robi wywiad sprzedażowy, druga sprzedaje dane jako usługę. Obie robią ponad 50 tys. dolarów miesięcznie w dwuosobowych zespołach. Pięć pomysłów na biznes: (1) szybka kwalifikacja leadów jako usługa, czyli ocena każdego zapytania ze strony klienta i przekazanie najlepszemu handlowcowi, (2) monitoring CRM, czyli sprawdzanie uśpionych kont, czy firma działa, została przejęta, coś ogłosiła albo się zamknęła, (3) alerty o zmianie pracy kontaktu, żeby handlowiec wiedział, kiedy napisać, (4) tracker przejęć, czyli czy transakcja jest zamknięta, martwa czy w toku według komunikatów kupującego, (5) wstępna kontrola bezpieczeństwa dostawcy, czy jego strona wymienia SOC 2, SSO i umowę powierzenia danych. Exa robi 8 grudnia sesję pytań na żywo i daje 20 dolarów kredytów na start.
+
+📎 Dodatkowo: wstęp o Spotify Wrapped, które użytkownicy udostępnili 635 mln razy w jeden dzień. Autor stawia, że Spotify sprzedaje więcej na Wrapped niż na Black Friday, bo podsumowanie buduje poczucie zaangażowania i strach przed pominięciem: kto nie ma Spotify, czuje się wykluczony. Wielu kopiuje ten schemat, ale Spotify robi go najlepiej co roku. Reszta to poniedziałkowa zachęta i stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Sam pomysł z meblami jest daleko od Ciebie, ale jego mechanika to gotowy produkt dla Video Audit: sprawdzenie "czy się zmieści", zanim ktoś wyda pieniądze. Marka wrzuca film do produkcji, a dopiero po fakcie okazuje się, że format nie pasuje do Reelsów, napisy wchodzą w interfejs, a pierwsze trzy sekundy nic nie mówią. Zrób w Video Audit darmowy, szybki "pre-check" scenariusza albo zmontowanej wersji: lista 8 do 10 punktów (format, bezpieczne strefy, hak, napisy, długość pod platformę), a pełny audyt jako płatny krok dalej. To tak samo nudne i konkretne jak formularz ubezpieczenia, i dokładnie dlatego ktoś za to zapłaci.
+
+Dla Studio F to samo działa od strony produkcji: przed dniem zdjęć w restauracji krótka checklista "czy lokal jest gotowy" (światło, godziny bez gości, zgody, dania przygotowane do ujęć, kto jest na miejscu). Część rzeczy, jak rezerwacja godzin czy zgoda właściciela, możesz zbierać formularzem, tak jak sprawdzarka załatwia windę. Mniej spalonych dni zdjęciowych to argument, który ARTMAKESENSESTUDIO może wpisać w ofertę.
+
+Taktyka z Exa przydaje się do szukania klientów: alerty o zmianie pracy i monitoring firm to sposób, żeby wiedzieć, kiedy marka food zmienia agencję, otwiera nowy lokal albo zatrudnia nowego szefa marketingu, czyli kiedy napisać z ofertą Video Audit. W Quote Builderze pomysł nr 1 to wskazówka na później: ocena zapytania od klienta (budżet, termin, typ filmu) zanim freelancer w ogóle odpisze.
+
+Wstęp o Spotify Wrapped to temat dla Cosmic Cowboy i dla Studio F. Cosmic Cowboy może na koniec roku zrobić własne "podsumowanie": animowany klip z najczęściej słuchanymi utworami kanału, gotowy do udostępnienia przez widzów. Studio F może zaproponować restauracjom roczne podsumowanie wideo (ile dań sfilmowano, najpopularniejsze posty, kulisy), które klient sam chętnie udostępni, a które przy okazji sprzedaje kolejny rok współpracy.
