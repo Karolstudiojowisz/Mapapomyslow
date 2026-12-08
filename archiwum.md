@@ -3912,3 +3912,25 @@ Dla Studio F to samo działa od strony produkcji: przed dniem zdjęć w restaura
 Taktyka z Exa przydaje się do szukania klientów: alerty o zmianie pracy i monitoring firm to sposób, żeby wiedzieć, kiedy marka food zmienia agencję, otwiera nowy lokal albo zatrudnia nowego szefa marketingu, czyli kiedy napisać z ofertą Video Audit. W Quote Builderze pomysł nr 1 to wskazówka na później: ocena zapytania od klienta (budżet, termin, typ filmu) zanim freelancer w ogóle odpisze.
 
 Wstęp o Spotify Wrapped to temat dla Cosmic Cowboy i dla Studio F. Cosmic Cowboy może na koniec roku zrobić własne "podsumowanie": animowany klip z najczęściej słuchanymi utworami kanału, gotowy do udostępnienia przez widzów. Studio F może zaproponować restauracjom roczne podsumowanie wideo (ile dań sfilmowano, najpopularniejsze posty, kulisy), które klient sam chętnie udostępni, a które przy okazji sprzedaje kolejny rok współpracy.
+
+
+---
+
+📅 GOOD MORNING - 8 grudnia 2026
+
+💡 Księgowy dla botów obsługi klienta
+Ktoś zapytał o to na Reddicie, a odpowiedź brzmi: tak, sklepy internetowe już za to płacą co miesiąc. Dlaczego teraz: sklepy płacą swojemu botowi za każdym razem, gdy bot uzna, że rozwiązał problem, od 0,99 do 1,50 dolara za rozmowę, zależnie od narzędzia. Tyle że klient, który po prostu wyszedł z czatu, też może zostać policzony jako "rozwiązany", a każde narzędzie liczy "rozwiązane" po swojemu, więc nie da się ich łatwo porównać. Pomysł: narzędzie, które sprawdza, czy bot naprawdę załatwił to, za co wystawił rachunek. Łączy rozmowy bota z zamówieniami w Shopify. Jeśli "rozwiązany" klient wraca dwa dni później z prośbą o zwrot, sprawa jest oznaczana. Na koniec miesiąca widać, ile naprawdę kosztowało każde realne rozwiązanie. Intercom już sprzedaje płatny dodatek tylko do oceniania tych rozmów, więc sklepy płacą za kontrolę. Sprzedajesz to dyrektorowi finansowemu jako jego najlepszy przyjaciel.
+
+🌍 Trend: błonnik to nowe białko
+Coca-Cola testuje błonnik w Coke Zero, Sprite Zero i Fresca w okolicach Nowego Jorku. Cheerios ogłosiło shake'i z białkiem i błonnikiem. W tym roku nawet popcorn i chipsy dostały wersje z błonnikiem. Wygląda to jak powtórka szału na białko. Szybki pomysł autora na aplikację: skaner kodów kreskowych, który mówi kupującemu, które z tych produktów mają sensowną ilość błonnika, w odniesieniu do jego profilu zdrowotnego.
+
+📎 Dodatkowo: wstęp o tym, że autor coraz częściej używa AI do montażu filmów, vlogów i treści. Modele świetnie montują, ale słabo opowiadają historie, a on nie jest operatorem. Dlatego poleca podręcznik 158 filmowych trików, każdy z krótkim demo, do użycia przy zdjęciach, storyboardach i generowaniu klipów AI, żeby myśleć jak filmowiec. Reszta to stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Najważniejsza rzecz w tym mailu jest we wstępie, nie w pomyśle dnia. Autor newslettera dla tysięcy twórców mówi wprost: AI świetnie montuje, ale nie umie opowiadać, a ja nie jestem filmowcem. To dokładnie Twoja przewaga i gotowa teza produktu. Ludzie, którzy generują klipy w Higgsfield i montują je automatycznie, kupują podręczniki trików, bo brakuje im opowiadania. Ty umiesz budować historię i montować pod muzykę. Produkt cyfrowy do sprawdzenia: krótki przewodnik albo pakiet szablonów "storytelling dla filmów z AI" (struktura ujęć, hak, rytm pod muzykę, przejścia) z przykładami z Cosmic Cowboy jako demo. To się sprzedaje twórcom, a odcinki Cosmic Cowboy stają się wizytówką, nie tylko kanałem.
+
+Sam pomysł z księgowym dla botów jest daleko od wideo, ale jego mechanika pasuje do Video Audit: sprawdź, czy to, za co płacisz, naprawdę zadziałało. Marki płacą za filmy i za ich promocję, a "wyświetlenie" liczy każda platforma po swojemu, tak jak "rozwiązaną rozmowę". Video Audit może łączyć publikacje z realnym skutkiem (zamówienia, rezerwacje, wejścia na stronę) i pokazać, ile kosztował film, który faktycznie coś sprzedał. To mocniejsza obietnica niż ocena estetyki, i trafia do osoby od budżetu, a nie od marketingu.
+
+Trend z błonnikiem to temat dla Studio F: marki spożywcze wypuszczają nowe wersje produktów z błonnikiem i białkiem, a każda premiera potrzebuje packshotów i krótkich filmów do social media, które pokażą "zdrowszą wersję" apetycznie. Warto w ofercie ARTMAKESENSESTUDIO dla marek food mieć gotowy pakiet "premiera nowego wariantu produktu" (packshot, trzy krótkie formaty pionowe, ujęcia AI w tle), bo tych premier będzie w przyszłym roku dużo.
