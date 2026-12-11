@@ -3980,3 +3980,27 @@ Quote Builder może ten model obsłużyć w jednej wycenie: pozycja "audyt" ze s
 Trend z produktami dla rozgłosu jest dla Studio F. Kolczyki w kształcie sosu to w praktyce gotowy scenariusz filmu, a taki produkt żyje tylko wtedy, gdy ktoś go dobrze pokaże. Pomysł na ofertę: "produkt, który nie istnieje", czyli krótki film z AI o absurdalnym gadżecie marki food (perfumy o zapachu pizzy, kurtka z kieszenią na frytki), jasno podany jako żart. Jeśli film złapie uwagę, marka robi krótką prawdziwą serię, a jeśli nie, kosztował tylko film. Cosmic Cowboy może sprawdzić to samo na sobie: jeden limitowany plakat albo naszywka z odcinka 1, zapowiedziana klipem, zamiast całego sklepu.
 
 Wstęp o Claude Explore to wskazówka dystrybucyjna dla Quote Buildera. Uproszczona darmowa wersja, na przykład kalkulator dnia zdjęciowego, którą każdy freelancer może skopiować i przerobić, pracuje jako lead magnet dla pełnego narzędzia. Najpierw sprawdź, czy Explore jest dostępne na Twoim koncie i jakie ma zasady publikacji, bo tu opieramy się tylko na opisie z newslettera.
+
+
+---
+
+📅 GOOD MORNING - 11 grudnia 2026
+
+💡 Lista remontowa hotelu napisana przez recenzje gości
+Nowa wykładzina w lobby czy prysznice, w których w końcu leci ciepła woda? Właściciel niezależnego hotelu zwykle ma budżet tylko na jedno i zgaduje, a setki recenzji gości leżą nieprzeczytane. Dlaczego teraz: 64% właścicieli hoteli odkłada, ogranicza albo odwołuje remonty. Koszty budowy i remontów są blisko rekordów, więc obiekty naprawia się kawałek po kawałku, a goście nagradzają te hotele, które trafiają z ulepszeniami pokoi, co w tym roku podnosi wskaźniki zadowolenia. Pomysł: wgrywasz recenzje hotelu i orientacyjne wyceny wykonawców, a dostajesz uszeregowaną listę remontów. Recenzje z Google, TripAdvisora i Booking.com (albo prosty eksport CSV) są grupowane według pokoju, udogodnienia i wpływu na rezerwacje, żeby jeden głośny wpis nie przejął budżetu. Każdy problem dostaje orientacyjną wycenę, więc właściciel widzi, co naprawić najpierw, a co może poczekać. Goście piszą ten raport za darmo od zawsze, trzeba go tylko zebrać w jeden widok.
+
+🌍 Trend: kalendarze adwentowe dawno wyszły poza czekoladę
+Wyszukiwania kalendarzy adwentowych wzrosły o 400%, a ludzie chętnie płacą za 12-dniowy rytuał rozpakowywania prawie wszystkiego. Onyx Coffee Lab zrobiło z niego kolekcjonerskie pudełko za 199 dolarów z 24 kawami single origin, puzzlami na 500 elementów i własną grą w przeglądarce. Aldi wypuściło w tym roku ponad 25 kalendarzy, od ostrych sosów po przysmaki dla psów, McCormick ma kalendarz z przyprawami i cukrami do wykończenia, a Mystery Tackle Box sprzedaje "12 Days of Fishmas" z przynętami wędkarskimi. Szybki pomysł autora: złóż 12-dniowe pudełko odliczania dla niszowych lokalnych marek albo sklepów na Shopify (palarnia kawy, piekarnia, butikowa siłownia) i zamień słaby produkt z czwartego kwartału w świąteczną premierę, za którą można wziąć więcej.
+
+📎 Dodatkowo: wstęp o "vibe hardware", czyli sprzęcie składanym hobbystycznie z pomocą AI. Autor pokazuje rodzinną chatkę w Alpach na panelach słonecznych i bez internetu, którą właściciel sprawdza z daleka dzięki dwóm małym radiom LoRa (radio małej mocy) gadającym ze sobą na 3 km. Według autora życie w vanie albo poza siecią staje się coraz bardziej wykonalne. Reszta to piątkowa stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Hotele są daleko od Ciebie, ale mechanika to dokładnie brakujący element Video Audit. Recenzje gości to darmowe badanie, które klient już ma, tylko go nie czyta. Dla restauracji albo marki food z Warszawy zbierz 100 ostatnich opinii z Google i pogrupuj je: co ludzie chwalą (to trzeba pokazać w wideo), o co pytają albo czego się boją (to trzeba wyjaśnić w wideo) i czego nikt nie zauważa, choć firma tym żyje. Na tej podstawie audyt mówi nie "macie słabe rolki", tylko "goście 23 razy piszą o chrupiącej skórce, a w żadnym Waszym filmie jej nie widać". To jest konkret, którego nikt nie podważy, bo napisali go klienci. Claude zrobi takie grupowanie w kwadrans z eksportu recenzji, więc to też dobry pierwszy moduł do zautomatyzowania.
+
+ARTMAKESENSESTUDIO może z tego zrobić lead magnet: darmowa "mapa recenzji" dla jednej lokalnej knajpy, a na końcu propozycja trzech krótkich filmów, które odpowiadają na najczęstsze komentarze. Hotele butikowe i pensjonaty też pasują, bo po remoncie każdy potrzebuje nowych zdjęć i filmu, a lista remontowa z recenzji mówi Ci, kto właśnie coś zmienił.
+
+Trend z kalendarzami to gotowy format dla Studio F na grudzień przyszłego roku, a w praktyce na wrzesień, bo wtedy marki planują Q4. Oferta: 12 dni odliczania w formie serii krótkich filmów, jeden produkt albo jedna przyprawa dziennie, nagrane w jeden dzień zdjęciowy, z AI do przejść i tła. Marka dostaje rytuał, do którego widz wraca codziennie, a studio sprzedaje serię zamiast pojedynczego spotu. W Quote Builderze to osobny pakiet "seria 12 odcinków" z ceną za cały cykl, nie za film, bo wtedy klient porównuje go z kampanią, a nie ze stawką dzienną.
+
+Cosmic Cowboy może sprawdzić ten format na sobie jeszcze w tym roku w mini skali: 12 dni z krótkimi klipami ze świata kanału (jedna planeta, jeden dźwięk, jeden kadr dziennie) jako zapowiedź odcinka 2. Nie wymaga nowej fabuły, a buduje nawyk wracania na profil.
