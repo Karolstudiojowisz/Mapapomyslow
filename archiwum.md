@@ -4100,3 +4100,29 @@ Ten sam wzór pasuje do pracy z Studio F. Na planie food spory zwykle dotyczą t
 Taktyka dnia to wprost instrukcja do Quote Buildera i Video Audit. Zanim dopiszesz kolejne funkcje, wklej ten tekst do Claude'a i daj się przepytać: kto jest pierwszym użytkownikiem, co robi dziś (arkusz, kalkulator w głowie), jedna rzecz, którą wersja 1 musi robić. Potem makieta HTML jednego ekranu wyceny i dopiero wtedy kod. Dla Video Audit to samo: wywiad, makieta raportu na jedną stronę, potem dopiero automatyzacja.
 
 Widżety Claude'a na ekran główny z wstępu to mały, konkretny test dla Ciebie: widżet z dzisiejszymi zleceniami i terminami albo licznik dni do kolejnego odcinka Cosmic Cowboy, zbudowany z opisu w kilka minut.
+
+
+---
+
+📅 GOOD MORNING - 16 grudnia 2026
+
+💡 Podręcznik pracownika dla agentów AI: z opisu stanowiska do pliku z zasadami decyzji
+Nowym pracownikom dawało się tygodnie szkolenia, opiekuna i jasną listę "rób" i "nie rób". Dziś zespoły instalują agenta AI, klikają "zatwierdź" jak regulamin i liczą, że nic się nie wysypie. Dlaczego teraz: 25% dużych firm w USA buduje systemy wieloagentowe. Zespoły zatrudniają agentów jak współpracowników, a ich instrukcje leżą w bałaganie w Notion albo w przypadkowym prompcie na Slacku. Najbardziej odczuwają to małe agencje AI, które co tydzień ustawiają agentów klientom i za każdym razem wymyślają zabezpieczenia od zera. Pomysł: narzędzie, które zamienia zwykły opis stanowiska w podręcznik operacyjny, którego agent może się trzymać. Wrzucasz ogłoszenie (np. "Konsultant obsługi klienta"), aplikacja dopytuje o niejasne miejsca ("czy może zwrócić więcej niż 50 dolarów?", "do jakich narzędzi ma dostęp?", "kiedy ma zawołać człowieka?") i wypluwa jeden czysty plik z logiką i decyzjami. Ktoś musi prowadzić HR dla agentów. Na start może to być plik skill.md z modelem decyzyjnym. Dzień 3 serii Shipmas.
+
+🌍 Trend: domowe zdrowie zamienia się w subskrypcję
+Badania krwi były kiedyś coroczną wizytą u lekarza, a dziś ludzie płacą z własnej kieszeni, żeby śledzić ponad 100 wskaźników z domu. Function Health (365 dolarów rocznie) i Superpower (199 dolarów rocznie) zrobiły z pełnych paneli krwi (hormony, ApoB, stany zapalne) masową roczną subskrypcję. WHOOP (Advanced Labs) i Oura (Health Panels) latami mierzyły ciało z zewnątrz, a teraz wciągają wyniki krwi do tej samej aplikacji. Monitory glukozy bez recepty (Dexcom Stelo, Abbott Lingo) i domowe urządzenia do pobierania krwi bez igły mają kolejki na 2027 rok. Szansa: ludzie mają ponad 100 wyników i zero pomysłu, co dalej. Niszowe narzędzia, które zamieniają surowe dane z krwi i wearables w jeden prosty tygodniowy plan działania (dla biegaczy, świeżych rodziców, trenujących siłowo), są wolne.
+
+📎 Dodatkowo: wstęp o filmiku, w którym ktoś puścił modelowi Astra 6.3 dźwięk z silnika, a model zdiagnozował usterkę i zbudował model 3D pokazujący zepsutą część, z myślą, że każde zlecenie zaczynające się od "co to za dźwięk?" to pomysł. Do tego zaproszenie na darmowy warsztat na żywo 17 grudnia o "odklejaniu papki" z produktu, designu i lejka oraz stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Ten pomysł opisuje dokładnie to, co już robisz w Claudzie, tylko nazywa to produktem. Masz własne skille, piszesz pliki z zasadami pod konkretne zadania, więc "podręcznik dla agenta" to dla Ciebie nie teoria, a gotowa umiejętność. Najprostsze zastosowanie to Quote Builder. Zamiast samego kalkulatora zrób plik zasad dla agenta, który odpowiada na zapytania o wycenę w imieniu ARTMAKESENSESTUDIO: jakie stawki może podać sam, do jakiego rabatu może zejść, kiedy musi zawołać Ciebie (zdjęcia za granicą, dron, prawa do muzyki, termin krótszy niż tydzień). To jest właśnie ten "jeden czysty plik z logiką", a przy okazji porządkuje Twoje własne zasady wyceny, które dziś siedzą w głowie.
+
+Dla Video Audit ten sam wzór daje powtarzalność. Spisz podręcznik audytora: na co patrzysz w pierwszych 3 sekundach, jak oceniasz hak, dźwięk, napisy, kiedy wynik to "do poprawy", a kiedy "do wyrzucenia". Agent robi pierwszy przebieg na materiałach marki, Ty dopisujesz wnioski. Bez takiego pliku każdy audyt robisz od zera, z nim audyt staje się produktem, który da się sprzedawać częściej.
+
+Przy Studio F to może być konkretna propozycja usługi. Studio, które przechodzi z robota slow motion na AI, potrzebuje zasad dla generacji: czego model nie może zmieniać w produkcie klienta (logo, kolor opakowania, proporcje porcji), kiedy ujęcie musi iść do akceptacji człowieka, jakie prompty są zakazane. Taki podręcznik generacji pod markę to coś, co możesz przygotować raz na klienta i odnawiać przy każdej kampanii.
+
+Wstęp z dźwiękiem silnika i modelem 3D zepsutej części to lekcja dla Video Audit: klient ufa diagnozie, kiedy widzi problem, a nie tylko o nim czyta. W raporcie pokazuj stopklatkę z zaznaczonym miejscem, gdzie widz odpada, zamiast samego opisu.
+
+Trend z subskrypcjami badań to dla Ciebie kierunek klientów, nie produkt. Marki z tego świata (laboratoria, aplikacje, suplementy, dietetyka) muszą tłumaczyć skomplikowane wyniki prostym obrazem, więc potrzebują krótkich filmów objaśniających i animacji danych. Dla Cosmic Cowboy nic tu nie ma.
