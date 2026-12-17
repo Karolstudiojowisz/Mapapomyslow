@@ -4126,3 +4126,27 @@ Przy Studio F to może być konkretna propozycja usługi. Studio, które przecho
 Wstęp z dźwiękiem silnika i modelem 3D zepsutej części to lekcja dla Video Audit: klient ufa diagnozie, kiedy widzi problem, a nie tylko o nim czyta. W raporcie pokazuj stopklatkę z zaznaczonym miejscem, gdzie widz odpada, zamiast samego opisu.
 
 Trend z subskrypcjami badań to dla Ciebie kierunek klientów, nie produkt. Marki z tego świata (laboratoria, aplikacje, suplementy, dietetyka) muszą tłumaczyć skomplikowane wyniki prostym obrazem, więc potrzebują krótkich filmów objaśniających i animacji danych. Dla Cosmic Cowboy nic tu nie ma.
+
+
+---
+
+📅 GOOD MORNING - 17 grudnia 2026
+
+💡 NIL jako usługa: gotowy pakiet sponsorski, który daje sportowcom z małych uczelni pierwsze lokalne umowy
+Pływaczka z małej uczelni trenuje trzy przecznice od siłowni, która chętnie pokazałaby w reklamie lokalną twarz, ale żadna ze stron nie wie, jak zacząć tę rozmowę. Dlaczego teraz: umowy sportowców za wizerunek (NIL) rosną, od czerwca 2025 roku przeszło przez nie ponad 800 milionów dolarów. Pieniądze są, a mimo to nawet zawodnicy z czołowych uczelni mają problem ze znalezieniem umów, więc mniejsze szkoły wykupują narzędzia sponsorskie, żeby ich zawodnicy nie zostali w tyle. Pomysł: pakiet "zrobione za Ciebie", coś jak Linktree dla profilu sponsorskiego sportowca: dyscyplina, szkoła, wyniki i zasięgi. Zawodnik dostaje czysty jednostronicowy pakiet sponsorski, gotowe propozycje pod siłownię czy bar na rogu i tracker, który przypomina o kontakcie, aż umowa zostanie podpisana. W mailu jest też link do strony, z której agent może zbudować listę kontaktów i robić ofertę pod każdą dyscyplinę osobno. Dzień 4 serii Shipmas.
+
+🌍 Trend: aplikacje muzyczne chcą dowodu, że utwór zrobił człowiek
+Muzyka "tylko od ludzi" idzie w górę. Deezer mówi, że ponad połowa nowych codziennych wrzutek to utwory w 100% z AI, i wprowadził przełącznik "Human-Only", który je odfiltrowuje. Tidal zakazał utworów w całości wygenerowanych, ale zostawia te zrobione z pomocą AI. YouTube w tym miesiącu wyciął w pełni wygenerowane utwory z wypłat z subskrypcji i oznacza te mocno oparte na AI. Suno dodaje "liner notes", czyli opis, ile ludzkiej pracy weszło w utwór. Rynek się dzieli na platformy, które przyjmują muzykę z AI, i takie, które jej nie chcą, tak jak diamenty z laboratorium podzieliły rynek biżuterii. Następne w kolejce są zdjęcia, teksty i grafika. Kto zbuduje certyfikat?
+
+📎 Dodatkowo: wstęp o powrocie zwykłej poczty: feedy są zatłoczone, a skrzynka pocztowa dostaje pełną uwagę. Sam Parr rozważa zamknięcie newslettera z ponad 32 tysiącami odbiorców na rzecz drukowanej wersji wysyłanej pocztą, a autor zastanawia się, co by było, gdyby laboratoria AI powtórzyły zagrywkę AOL z płytami CD wysyłanymi do domów. Do tego stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Trend dnia dotyczy Cosmic Cowboy bardziej niż cokolwiek w tej serii. Kanał stoi na muzyce generatywnej, a platformy właśnie zaczynają ją filtrować, odcinać od wypłat i oznaczać. To nie jest powód, żeby się wycofać, tylko żeby od razu pokazać, ile w tym jest Twojej ręki: scenariusz, postać, montaż pod muzykę, dobór i cięcie utworów, animacja. Zrób z tego część formatu: krótkie "liner notes" pod każdym odcinkiem (co zrobiło AI, co zrobiłeś Ty) i co jakiś czas materiał zza kulis z osi czasu montażu. Na YouTube trzymaj się tego, żeby utwory były wyraźnie "z pomocą AI", a nie wygenerowane w całości, bo od tego zależy, czy kanał w ogóle zarabia. Ta przejrzystość może być wyróżnikiem: kosmiczny kowboj, który otwarcie pokazuje warsztat, wygląda uczciwiej niż setki anonimowych kanałów z muzyką z generatora.
+
+Ten sam podział dotknie Studio F. Marki food zaczną pytać, czy reklama jest z AI, a część z nich będzie chciała to wiedzieć na piśmie. Proponuj przy każdej kampanii prostą metryczkę produkcji: które ujęcia są z kamery, które z generacji, co było retuszowane. To chroni studio i markę, kiedy platformy reklamowe zaczną wymagać oznaczeń.
+
+Sam pomysł z NIL nie jest Twoim rynkiem, ale mechanizm jest: gotowy pakiet sponsorski dla kogoś, kto ma zasięg i nie umie go sprzedać. W Polsce to lokalni sportowcy, kluby i małe drużyny szukające sponsora u siłowni, restauracji czy salonu samochodowego. ARTMAKESENSESTUDIO może dać im to, czego nie da Linktree: krótki film prezentacyjny zawodnika albo klubu plus jednostronicowy pakiet dla sponsora. Do Quote Buildera dodaj szablon "film sponsorski dla klubu" z ceną za dzień zdjęć i wersjami pod social media sponsora. Klientem płacącym bywa wtedy sam sponsor, bo dostaje gotowy materiał ze swoim logo.
+
+Wstęp o zwykłej poczcie to podpowiedź do Video Audit: zamiast kolejnego maila wyślij kilku wybranym markom drukowaną kartkę z kodem QR do darmowego, jednominutowego audytu ich ostatniej reklamy. Paczka na biurku dyrektora marketingu dostaje uwagę, której mail już nie dostanie.
