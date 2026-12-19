@@ -4178,3 +4178,31 @@ Dla Video Audit weź z tego zasadę "bez logowania": marka wkleja link do swojeg
 Trend ze światłami to lokalne zlecenia na grudzień: krótkie filmy promujące pokazy świateł, jarmarki i iluminacje miejskie, najlepiej z dronem nocą. Te wydarzenia sprzedają bilety, więc potrzebują reklam co roku w tym samym terminie, a to dobry powracający klient. Dla Cosmic Cowboy to motyw na krótki odcinek albo shorta: przejazd przez świecącą galaktykę jak przez świąteczny pokaz, z muzyką zsynchronizowaną ze światłami.
 
 Wstęp o pokoju do nauki to lekcja dla Twojego Instagrama: ludzie zostają, gdy robią coś razem. Seria z zaproszeniem widzów do wspólnego wyzwania (np. tygodniowe nagrywanie jednego ujęcia dziennie z podróży) buduje powroty lepiej niż pojedyncze posty.
+
+
+---
+
+📅 GOOD MORNING - 19 grudnia 2026
+
+💡 Aplikacja do zgód na wizerunek z kodem QR dla fotografów eventowych, a potem licencjonowanie oczyszczonych zdjęć dla laboratoriów AI
+Modelka podpisała zgodę na wizerunek w 2024 roku, a teraz pozywa sieć handlową, która użyła tej sesji do reklam generowanych przez AI. Wszystko rozbija się o to, co było w jej zgodzie. A teraz wyobraź sobie 200 gości sfotografowanych na firmowej imprezie: klient wybiera zdjęcie i nikt nie może znaleźć zgody tej osoby. Dlaczego teraz: firmy AI kupują hurtowo zdjęcia z czystymi prawami (dane Grand View Research), fotografowie wciąż kłócą się na Reddicie, jak ogarniać zgody na żywych wydarzeniach, i zapłacą roczny abonament, żeby przestać nosić podkładki z papierami. Pomysł: gość skanuje kod QR, podpisuje zgodę na telefonie w 10 sekund i robi szybkie selfie, żeby imiona i twarze nigdy się nie pomyliły. Fotografowie płacą, żeby pozbyć się papierów i mieć się czym zasłonić, a Ty po cichu budujesz bibliotekę prawnie oczyszczonych zdjęć z prawdziwego życia. To biblioteka jest prawdziwą nagrodą: Shutterstock właśnie otworzył dla zespołów AI zbiór 1,5 miliarda licencjonowanych zdjęć i filmów do trenowania. Plan: wejść głęboko w jedną kategorię, np. wydarzenia na żywo i tłumy, i stać się głównym źródłem oczyszczonych zdjęć ludzi dla laboratoriów AI. Pierwszy krok: porozmawiać w tym tygodniu z trzema fotografami eventowymi, jak dziś zbierają zgody i ile zapłaciliby, żeby przestać gonić papiery. Dzień 6 serii Shipmas.
+
+🌍 Hidden Niche: wirtualne spacery 3D dla gospodarzy Airbnb robione z istniejących zdjęć ogłoszenia
+Bonusowy pomysł dnia, czyli produktyzacja wiralowego posta z X. Ktoś wrzucił zdjęcia z ogłoszenia Airbnb do modelu Astra 6.3 i dostał interaktywny spacer 3D po domku. Pomysł: agent wyszukuje ogłoszenia w wybranym mieście z filtrem na ładne obiekty (np. "domki z 3 sypialniami z widokiem na jezioro"), wrzuca ich zdjęcia do Astra 6.3, buduje spacer 3D i wysyła gotowy spacer prosto do gospodarza. Zarobek: jednorazowa opłata za zatrzymanie spaceru albo abonament za jego aktualizację. Airbnb właśnie wprowadziło plany pięter 3D, ale gospodarz musi sam obejść i zeskanować każdy pokój. Raz ustawiony agent na OpenAI Dots i Astra 6.3 produkuje spersonalizowane spacery na autopilocie.
+
+📎 Dodatkowo: wstęp o stronie Early Tools, która codziennie zbiera setki list oczekujących i narzędzi w becie, wybieranych ręcznie. To sposób, żeby zobaczyć, nad czym pracują twórcy, zanim ktokolwiek o tym usłyszy, i sprawdzić, które kategorie są już zatłoczone, zanim spalisz weekend na budowaniu. Do tego stopka: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+To pierwszy pomysł z serii Shipmas, który dotyka Twojej codziennej pracy wprost. Nagrywasz ludzi na eventach, w firmach i na planach reklamowych, a zgody na wizerunek zwykle są na kartce albo nigdzie. Sprawa modelki pokazuje, gdzie to idzie: zgoda podpisana pod reklamę klasyczną nie obejmuje użycia twarzy do generacji AI. Dla ARTMAKESENSESTUDIO zrób własny standard już teraz: kod QR na planie, zgoda w telefonie z selfie i osobnym punktem "użycie w materiałach generowanych lub modyfikowanych przez AI" (tak albo nie). To nie jest produkt do sprzedaży od razu, tylko zabezpieczenie, które klient korporacyjny doceni przy pierwszym pytaniu działu prawnego.
+
+Przy Studio F to jest temat na rozmowę od zaraz. Studio, które przechodzi z robota slow motion na AI, będzie używać rąk, twarzy i sylwetek aktorów z wcześniejszych zdjęć jako materiału do generacji. Jeśli stare zgody tego nie obejmują, ryzyko leży po stronie studia i marki. Zaproponuj aktualizację wzoru zgody dla aktorów i modeli rąk oraz prosty rejestr: kto, na jakim planie, na co się zgodził. To łączy się z metryczką produkcji z 17 grudnia (co z kamery, co z generacji).
+
+Do Quote Buildera dodaj w wycenie pozycję "zgody i prawa do wizerunku" z wariantem "z prawem do użycia w AI" droższym niż standard. Freelancerzy wideo tego dziś nie wyceniają, a to realny koszt i ryzyko, więc kalkulator, który o tym przypomina, wygląda na narzędzie od kogoś z branży.
+
+Druga część pomysłu, czyli sprzedaż oczyszczonych materiałów do trenowania AI, dotyczy Twojego archiwum. Masz dużo ujęć z podróży, krajobrazów, ulic i przyrody. Ujęcia bez rozpoznawalnych ludzi albo z podpisanymi zgodami to towar, który rynek danych zaczyna kupować. Zrób przegląd dysków i odłóż osobno materiał "czysty prawnie", z opisem miejsca i daty. Nawet jeśli nie sprzedasz go laboratoriom, ta sama selekcja nadaje się do banków stockowych.
+
+Bonusowy pomysł ze spacerami 3D to dla Ciebie test usługi lokalnej. Weź 5 ładnych obiektów z Airbnb albo Booking w okolicy, z istniejących zdjęć zrób krótki przelot kamery wygenerowany w Higgsfield (Seedance albo Kling z klatką startową z ich zdjęcia) i wyślij gospodarzowi gotowy 10 sekundowy film do ogłoszenia i na Instagram. Gotowy efekt w wiadomości sprzedaje lepiej niż oferta. Jeśli ktoś odpowie, proponujesz prawdziwe nagranie z dronem i gimbalem jako wersję premium. W Quote Builderze to osobny pakiet "wynajem krótkoterminowy": wersja z AI z samych zdjęć i wersja z dniem zdjęciowym.
+
+Wstęp o Early Tools to praktyczna lekcja przed budowaniem Video Audit i Quote Buildera: zanim dopiszesz kolejną funkcję, zobacz, ile podobnych narzędzi jest już na listach oczekujących. Dla Cosmic Cowboy to też dobre miejsce, żeby wyłapywać nowe narzędzia do animacji i muzyki, zanim zrobi się o nich głośno.
