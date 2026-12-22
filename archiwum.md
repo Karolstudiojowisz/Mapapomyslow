@@ -4260,3 +4260,29 @@ Przy Studio F zadatek ma inną postać: rezerwacja studia i robota na konkretny 
 Trend z lodowatą wodą ma polski odpowiednik: morsowanie, kluby morsów i styczniowe akcje charytatywne. To wdzięczny materiał reportażowy, bo jest para, reakcje na twarzach, dźwięk i wyraźny finał w jednym ujęciu. Napisz teraz do jednego klubu nad wodą w okolicy Warszawy i zaproponuj 30-sekundowy film z wejścia do wody w zamian za zgodę na publikację w portfolio. Na Instagram daj od razu twarz w pierwszej sekundzie lodowatej wody, bez wstępu. Jeśli wyjdzie, ten sam film jest ofertą dla organizatorów większych wydarzeń zimowych.
 
 Wstęp o wynajmowaniu gustu to pomysł na mały produkt: Twoje zasady montażu pod muzykę i retuszu spisane jako skill dla agenta, na przykład lista kontrolna czyszczenia ujęcia albo reguły cięcia do rytmu. Kwota 100 dolarów miesięcznie jest niska, więc traktuj to jako dodatek i dowód kompetencji, a nie główny plan. Tę samą metodę zastosuj w Cosmic Cowboy: spisz stały zestaw zasad wyglądu i brzmienia (kolory, ruch kamery, instrumenty), żeby każdy kolejny odcinek trzymał jeden świat.
+
+
+---
+
+📅 GOOD MORNING - 22 grudnia 2026
+
+💡 Sprawdzarka bezpieczeństwa aplikacji AI dla szkół: wpisujesz nazwę, dostajesz jedną odpowiedź
+Szkoły chcą AI, ale chcą, żeby było bezpieczne. Dlaczego teraz: większość uczniów używa AI do zadań domowych, a mniej niż połowa dyrektorów mówi, że ich szkoła ma na to jakiekolwiek zasady (badania RAND wśród uczniów i szkół). Pomysł: wpisujesz aplikację i dowiadujesz się, czy jest bezpieczna dla uczniów. Odpowiedź jest jedna z trzech: bezpieczna, używać ostrożnie albo odpuścić, a do tego zdanie z polityki prywatności, które to potwierdza. Start: przeanalizować 50 aplikacji, o które nauczyciele pytają najczęściej, i rozdać tę listę za darmo. Potem brać pieniądze od okręgów szkolnych za aktualizowanie ich własnej listy zatwierdzonych aplikacji. Cena poniżej 10 000 dolarów rocznie łatwiej przechodzi przez zatwierdzanie, a w USA jest ponad 13 000 okręgów szkolnych. Dzień 9 serii Shipmas.
+
+🛠️ Taktyka dnia: jeden livestream zamieniony na 18 materiałów
+Zespół IdeaBrowser zrobił na Riverside transmisję na żywo, w której przerabiał stronę docelową jednego założyciela, żeby zdobywała więcej klientów. Z 79 minut warsztatu powstało 18 klipów do mediów społecznościowych. Riverside podłączony przez MCP do Claude Opus 5.5 i Fable 5.2 sam wybrał najciekawsze momenty, a agenci je wycięli. Przepis w trzech krokach: nagraj sesję w Riverside razem z ekranem, na którym pracujesz; mów na głos, co robisz, bez dbania o szlif; podłącz MCP i poproś o najciekawsze momenty, a agenci zrobią klipy.
+
+📎 Dodatkowo: wstęp o Museum of Failure, gdzie leżą Google Glass, Juicero, Pets.com i New Coke. Autor przekonuje, że założyciele powinni częściej oglądać porażki, bo to w nich jest najwięcej lekcji i najlepszych pomysłów: część była za wcześnie, część źle zaprojektowana, część po prostu zła. Do tego stopka: zostały trzy pomysły w serii, quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Sam produkt to rynek edukacji w USA i nie jest Twój. Warto z niego wziąć mechanizm sprzedaży, bo powtarza się drugi raz w tym tygodniu po 20 grudnia: darmowa lista 50 ocen jako przynęta, a płatna wersja to utrzymanie listy dla jednego klienta. Odpowiedź w trzech stopniach (bezpieczne, ostrożnie, odpuść) plus jedno zdanie dowodu to dobry format wyniku dla Video Audit. Zamiast wielostronicowego raportu marka dostaje werdykt dla każdego filmu: zostawić, poprawić albo zdjąć, i obok konkretną sekundę nagrania, która to uzasadnia. Taki wynik czyta się w minutę i łatwo go przekazać szefowi marketingu.
+
+Najważniejsza dla Ciebie jest dziś taktyka, bo to Twoje rzemiosło. Wycinanie z długiego materiału najlepszych momentów robisz od lat ręcznie, a teraz robią to agenci. Masz dwie drogi. Pierwsza: użyj tego sam, czyli nagraj przy pracy nad retuszem albo czyszczeniem ujęcia jedną sesję z komentarzem na głos i daj agentowi wybrać fragmenty na Instagram. To zasila Twój profil treścią typu "przed i po", którą Instagram lubi, bez osobnego planu zdjęciowego. Druga: sprzedaj to jako usługę ARTMAKESENSESTUDIO. Firmy, które robią webinary, podcasty i transmisje, mają godziny nagrań i zero klipów. Pakiet "jedna transmisja, 15 klipów z napisami i okładkami" to stała, powtarzalna praca co miesiąc, a Twoją przewagą nad samym agentem jest wybór momentu pod historię i montaż do rytmu.
+
+Przy Studio F zapytaj, czy powstają nagrania kulis z planów zdjęciowych. Jeden dzień planu nagrany z boku to materiał na serię krótkich klipów dla studia i dla marek, które obsługują, a agent skraca wybór fragmentów do kilku minut. To dobry argument przy przejściu studia na AI: nie tylko generacja ujęć, ale też szybszy obieg treści z tego, co już nakręcone.
+
+Dla Cosmic Cowboy ten sam przepis działa na proces twórczy: nagraj jedną sesję tworzenia muzyki i animacji do kolejnego odcinka, a agent wytnie z niej zapowiedzi. Kanał żyje między odcinkami, a widz widzi, kto stoi za postacią.
+
+Wstęp o muzeum porażek przyda się przy Quote Builderze: zanim dodasz kolejną funkcję, sprawdź dwa lub trzy kalkulatory wycen, które zniknęły z rynku, i zapisz jednym zdaniem, dlaczego. To tańsza lekcja niż własna.
