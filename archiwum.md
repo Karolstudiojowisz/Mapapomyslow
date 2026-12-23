@@ -4286,3 +4286,31 @@ Przy Studio F zapytaj, czy powstają nagrania kulis z planów zdjęciowych. Jede
 Dla Cosmic Cowboy ten sam przepis działa na proces twórczy: nagraj jedną sesję tworzenia muzyki i animacji do kolejnego odcinka, a agent wytnie z niej zapowiedzi. Kanał żyje między odcinkami, a widz widzi, kto stoi za postacią.
 
 Wstęp o muzeum porażek przyda się przy Quote Builderze: zanim dodasz kolejną funkcję, sprawdź dwa lub trzy kalkulatory wycen, które zniknęły z rynku, i zapisz jednym zdaniem, dlaczego. To tańsza lekcja niż własna.
+
+
+---
+
+📅 GOOD MORNING - 23 grudnia 2026
+
+💡 Świadectwo z jazdy: instruktor stuka 3 razy, rodzic dostaje SMS z oceną lekcji
+Rodzice wydają ponad 1000 dolarów na lekcje jazdy i nadal nie wiedzą, czy ich nastolatek umie zaparkować równolegle. Instruktorzy pracujący na własny rachunek liczą godziny na papierowej podkładce i po każdej lekcji odpisują na tę samą wiadomość "jak tam moje dziecko?". Dlaczego teraz: egzamin praktyczny zrobił się trudniejszy. W Massachusetts w 2025 roku oblało go ponad 74 800 osób (42 procent zdających, dane urzędu komunikacji przez MassLive), a AAA wskazuje na zbyt mało godzin jazdy z opiekunem. Stany zaostrzają przepisy, na przykład Waszyngton wprowadza obowiązkowy kurs dla 18-latków. Istniejące systemy dla szkół jazdy, jak DrivePlan (od 19,99 do 89,99 dolarów miesięcznie), są zbudowane pod floty wielu aut, a samodzielny instruktor chce czegoś szybkiego z fotela pasażera. Pomysł: dziennik lekcji na 3 stuknięcia. Po jeździe instruktor zaznacza ćwiczone umiejętności (włączanie się na autostradę, skrzyżowania równorzędne, parkowanie równoległe), dopisuje jedną notatkę i wysyła, a rodzic dostaje SMS ze świadectwem. Udokumentowane godziny pomagają też obniżyć składkę ubezpieczenia. Dzień 10 serii Shipmas.
+
+🌍 Trend: wynajem choinek i plan na cztery sezony
+Właściciele domów zapłacą, żeby ominąć bałagan na obu końcach grudnia. Wynoszenie uschniętej choinki pod śmietnik w styczniu to obowiązek, z którego lokalne firmy zrobiły powtarzalny biznes. The Living Christmas Co. od 18 sezonów dowozi żywe choinki w donicach po Los Angeles i odbiera je w styczniu, żeby rosły do kolejnego roku. RentXmasTree od 2009 roku robi to samo w Północnej Kalifornii i bierze od 109 do 261 dolarów za 30 dni wynajmu jodły albo cedru z dowozem i odbiorem. Gdy drzewo wyrasta z donicy, sprzedaje się je do posadzenia, a na trasy wchodzą młodsze sztuki. Model: choinka w abonamencie. Klient zapisuje się raz, drzewo przyjeżdża na początku grudnia (wersja ubrana to marżowa dopłata), a w styczniu ekipa je zabiera. Prawdziwym kapitałem jest lista klientów: dom, który płaci ponad 200 dolarów za wyręczenie z choinki, zapłaci też za jesienne dynie na ganek, świąteczne oświetlenie i wiosenne donice. Jedna lista, cztery sezonowe wypłaty w roku.
+
+📎 Dodatkowo: wstęp o Shell od Shopify Labs, nowej aplikacji na Maca i przeglądarkę, w której zespół agentów buduje własne oprogramowanie na żywych danych sklepu. Wpisujesz, czego potrzebuje firma (na przykład program członkowski z miesięcznymi pakietami coachingu), a agenci przerabiają strony zamówień, produktów i klientów w wersji roboczej do zatwierdzenia. Jest w cenie planu Shopify i obejmuje też usługi, członkostwa i kursy. Autor chce podpiąć do niego MCP IdeaBrowser. Do tego stopka: zostały dwa pomysły w serii, quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Szkoły jazdy to nie Twój rynek, ale mechanizm jest Twój: klient płaci, a potem nie widzi postępu i pisze "jak idzie?". W zleceniach ARTMAKESENSESTUDIO to dzieje się między dniem zdjęciowym a oddaniem montażu. Dla Quote Buildera to pomysł na drugi ekran po akceptacji wyceny: status zlecenia na 3 stuknięcia (materiał zgrany, pierwsza wersja, poprawki, oddane), który sam wysyła klientowi krótką wiadomość. 21 grudnia był link z zadatkiem, wcześniej link zbierający materiały. Kolejność układa się w jeden przepływ: wycena, zadatek, materiały, status. Nie buduj wszystkiego naraz, status zrób jako ostatni, bo klient najmniej za niego zapłaci, ale najbardziej go doceni.
+
+Test bez kodu: przy najbliższym zleceniu wyślij klientowi po każdym etapie jedną wiadomość z gotowego szablonu i zapisz, ile razy sam zapytał o postęp. Jeśli ani razu, masz zdanie na stronę Quote Buildera.
+
+Dla Video Audit weź format świadectwa: lista umiejętności z ocenami zamiast eseju. Marka dostaje dla swoich filmów te same 5 pozycji co miesiąc (hak w pierwszych sekundach, czytelność produktu, dźwięk, napisy, wezwanie do działania), więc widzi postęp jak rodzic po lekcji. To otwiera abonament zamiast jednorazowej diagnozy.
+
+Przy Studio F ten sam schemat działa wobec ich klientów: po dniu zdjęciowym marka dostaje krótki raport, ile ujęć powstało, które produkty są gotowe i kiedy wersja do akceptacji. Zaproponuj gotowy szablon takiej wiadomości, który wypełniasz w 2 minuty po planie. To drobiazg, który odróżnia dostawcę od partnera.
+
+Trend z choinkami to lekcja o liście klientów, a Twoja lista to marki, które już raz coś u Ciebie zamówiły. Zapisz teraz cztery sezonowe pakiety dla lokalnych firm i gastronomii: wiosenna sesja nowego menu, letnie ujęcia ogródka, jesienna aktualizacja, grudniowe życzenia świąteczne. Wyślij do trzech dawnych klientów jedną wiadomość z całym kalendarzem rocznym w jednej cenie. Jedna rozmowa, cztery zlecenia.
+
+Wstęp o Shell przyda się przy ARTMAKESENSESTUDIO: agenci budujący program członkowski na danych sklepu to sygnał, że sprzedaż pakietów usług w abonamencie robi się łatwa technicznie. Dla Cosmic Cowboy to samo: miesięczne członkostwo z dostępem do kulis i utworów przed premierą możesz postawić bez kodowania, gdy będziesz miał regularne odcinki.
