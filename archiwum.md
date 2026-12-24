@@ -4314,3 +4314,29 @@ Przy Studio F ten sam schemat działa wobec ich klientów: po dniu zdjęciowym m
 Trend z choinkami to lekcja o liście klientów, a Twoja lista to marki, które już raz coś u Ciebie zamówiły. Zapisz teraz cztery sezonowe pakiety dla lokalnych firm i gastronomii: wiosenna sesja nowego menu, letnie ujęcia ogródka, jesienna aktualizacja, grudniowe życzenia świąteczne. Wyślij do trzech dawnych klientów jedną wiadomość z całym kalendarzem rocznym w jednej cenie. Jedna rozmowa, cztery zlecenia.
 
 Wstęp o Shell przyda się przy ARTMAKESENSESTUDIO: agenci budujący program członkowski na danych sklepu to sygnał, że sprzedaż pakietów usług w abonamencie robi się łatwa technicznie. Dla Cosmic Cowboy to samo: miesięczne członkostwo z dostępem do kulis i utworów przed premierą możesz postawić bez kodowania, gdy będziesz miał regularne odcinki.
+
+
+---
+
+📅 GOOD MORNING - 24 grudnia 2026
+
+💡 Recepcjonistka SMS dla jednoosobowych gabinetów: potwierdza albo przekłada wizytę w jednej odpowiedzi
+Masażyści, kosmetolodzy i chiropraktycy pracujący w pojedynkę chcą czuć, że mają kogoś na recepcji. Gdy klient pisze w trakcie zabiegu "możemy przełożyć na piątek?", ręce są zajęte, a po trzech godzinach termin już przepadł. Dlaczego teraz: 32 procent praktyk medycznych zanotowało w 2026 roku wzrost niestawiennictw (ankieta MGMA Stat), a firmy programistyczne już dużo płacą za dotarcie do małych gabinetów, bo jedna uratowana wizyta zwraca koszt narzędzia. Pełne systemy jak Jane sprzedają całą obsługę gabinetu, a samodzielny właściciel na Kalendarzu Google chce tylko, żeby ktoś odpisywał na SMS-y. Pomysł: agent SMS podpięty pod Kalendarz Google. Dobę przed wizytą pisze do klienta, ten odpowiada "tak" albo prosi o inny termin, agent sprawdza wolne okienka, rezerwuje i aktualizuje kalendarz. Bez aplikacji i bez panelu. Budowa: Kalendarz Google, Twilio do dwustronnych SMS-ów (z rejestracją nadawcy, żeby wiadomości nie lądowały w spamie), agent czytający odpowiedzi, zgoda klienta przy rezerwacji i zero danych medycznych w treści. Model: abonament miesięczny plus dopłata za nadmiarowe SMS-y, cenę ustalić po rozmowach z 10 lokalnymi właścicielami. Uratowanie jednego pustego okienka tygodniowo spłaca narzędzie. Na start: gabinety masażu, kosmetolodzy i gabinety medycyny estetycznej, chiropraktycy i fizjoterapeuci płatni gotówką. Dzień 11 serii Shipmas.
+
+🌍 Trend: Black Friday 2026, agenci zakupowi weszli do głównego nurtu
+Pierwszy prawdziwy sezon świątecznych zakupów robionych przez agentów AI. Z 352,4 mld dolarów globalnych wydatków w Cyber Week 77,5 mld miało AI w procesie (Salesforce), a autonomiczne finalizacje zakupów wzrosły 205 razy rok do roku (Forter). Koszyk agenta to średnio 223 dolary wobec 99 dolarów u człowieka, prowadzą Muse od Meta, Grok i ChatGPT. 86 procent zakupów agentów odbywa się na zwykłych stronach sklepów, więc sklepy z tępymi blokadami botów odcinają swoich największych klientów, nie wiedząc o tym. Duże platformy jak Amazon blokują zewnętrznych agentów, a marki z własnym asystentem zakupowym rosły o 69 procent szybciej. W 2027 roku przygotowanie sklepów internetowych tak, żeby agent mógł je przeczytać i dokończyć zakup, to szeroko otwarta nisza.
+
+📎 Dodatkowo: wstęp o darmowej, otwartej umiejętności (skill) dla Claude Code, Codex i Cursor. Ethan zebrał swoje najlepsze trójwymiarowe wirtualne spacery (piekarnia, siłownia, fryzjer, sklep ze skateboardami) w jeden pakiet na GitHubie. Po instalacji agent zamiast płaskich stron do przewijania buduje przestrzenie 3D, po których klient "chodzi". Autor sam by z tym chodził do lokalnych firm i sprzedawał nowe doświadczenie. Do tego stopka: wigilijny pół dzień pracy, quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Gabinety to nie Twój rynek, ale problem jest Twój: wiadomość od klienta przychodzi, gdy masz ręce zajęte kamerą albo siedzisz w montażu, a odpowiadasz po kilku godzinach. Dla Quote Buildera to argument za jedną funkcją: gdy ktoś wypełni kalkulator, dostaje od razu SMS albo maila z wyceną widełkową i linkiem do rezerwacji rozmowy w Twoim kalendarzu. Szybkość odpowiedzi wygrywa zlecenie częściej niż cena. Przepływ z ostatnich dni rośnie: wycena, zadatek (21 grudnia), materiały, status (23 grudnia), a dziś automatyczna pierwsza odpowiedź. To właśnie ją zrób najpierw, bo działa jeszcze przed sprzedażą.
+
+Test bez kodu: przez dwa tygodnie zapisuj, po ilu godzinach odpowiadasz na nowe zapytania i ile z nich zamieniło się w zlecenie. Jeśli powyżej 3 godzin konwersja spada, masz liczbę do strony Quote Buildera i powód, żeby to zbudować.
+
+Trend z agentami zakupowymi to dla Studio F temat na rozmowę z klientami food: agent nie patrzy na ładne zdjęcie tak jak człowiek, czyta opis, warianty i dane produktu. Marki, które sprzedają online, potrzebują teraz ujęć, które dobrze się opisują: produkt na czystym tle, opakowanie z czytelną etykietą, krótkie wideo z jedną informacją. To nowy argument za pakietem zdjęć katalogowych obok reklamowych, robionych w tym samym dniu planu.
+
+Dla Video Audit dodaj jedną pozycję do świadectwa: "czy agent zrozumie ten film". Tytuł, opis, napisy i pierwsza klatka to dane, które czytają agenci i wyszukiwarki AI. Marka dostaje ocenę, czy jej wideo jest widoczne dla maszyn, nie tylko dla ludzi.
+
+Wstęp o przestrzeniach 3D to najbliższa Ci rzecz dzisiaj. Dla ARTMAKESENSESTUDIO to gotowa usługa dla lokalnych kawiarni i restauracji: nagrywasz wnętrze, a agent z tą umiejętnością buduje stronę, po której klient przechodzi od wejścia do stolika. Zainstaluj skill w Claude Code, zrób wersję dla jednego znajomego lokalu za darmo i pokaż ją trzem kolejnym z gotową ceną. Dla Cosmic Cowboy ten sam pakiet może zbudować statek kosmiczny jako stronę kanału, po której widz chodzi między odcinkami.
