@@ -4340,3 +4340,29 @@ Trend z agentami zakupowymi to dla Studio F temat na rozmowę z klientami food: 
 Dla Video Audit dodaj jedną pozycję do świadectwa: "czy agent zrozumie ten film". Tytuł, opis, napisy i pierwsza klatka to dane, które czytają agenci i wyszukiwarki AI. Marka dostaje ocenę, czy jej wideo jest widoczne dla maszyn, nie tylko dla ludzi.
 
 Wstęp o przestrzeniach 3D to najbliższa Ci rzecz dzisiaj. Dla ARTMAKESENSESTUDIO to gotowa usługa dla lokalnych kawiarni i restauracji: nagrywasz wnętrze, a agent z tą umiejętnością buduje stronę, po której klient przechodzi od wejścia do stolika. Zainstaluj skill w Claude Code, zrób wersję dla jednego znajomego lokalu za darmo i pokaż ją trzem kolejnym z gotową ceną. Dla Cosmic Cowboy ten sam pakiet może zbudować statek kosmiczny jako stronę kanału, po której widz chodzi między odcinkami.
+
+
+---
+
+📅 GOOD MORNING - 25 grudnia 2026
+
+💡 Rekrutacja z AI w zasięgu ręki: wklejasz ogłoszenie, dostajesz 45-minutowe zadanie próbne "z otwartą książką" i pytania na rozmowę na żywo
+Kandydaci już używają AI na każdym etapie rekrutacji. 59 procent menedżerów zatrudniających podejrzewa kandydatów o korzystanie z AI w trakcie testów na żywo (raport GCheck 2026 Trust in Hiring), a SHRM Labs nawołuje do całkowitej zmiany sposobu sprawdzania umiejętności. Kandydaci też nie znoszą starego formatu, zwłaszcza zadań domowych, które zjadają cały weekend i kończą się milczeniem firmy. Budżet już jest: zespoły płacą miesięczne abonamenty za narzędzia typu TestGorilla ze sztywnymi testami przeciw ściąganiu, a reklamodawcy płacą prawie 80 dolarów za kliknięcie na frazę "hiring assessment tool". Pomysł: zamiast walczyć z AI, sprawdzić, jak dobrze kandydat nim kieruje. Wklejasz opis stanowiska, dostajesz próbkę pracy na 45 minut, w której AI wolno używać, i dokładne pytania do zadania na żywo. Rekruter widzi jak na rentgenie, jak kandydat pisze polecenia, jakich narzędzi i umiejętności używa. Styczniowe rekrutacje ruszają w przyszłym tygodniu. Dzień 12, ostatni dzień serii Shipmas.
+
+🌍 Trend: Dorośli znowu urządzają piżama party
+Milenialsi i pokolenie Z zamiast drinków za 18 dolarów organizują eleganckie wieczory w domu. Pinterest uznał "Slumber Squads" za jeden z przełomowych trendów 2027 roku: wyszukiwania pasujących piżam dla grupy przyjaciół wzrosły o 340 procent, a zapisy pomysłów na piżama party dla dorosłych o 240 procent. Stylistki wydarzeń już sprzedają gotowe aranżacje z deskami przekąsek (grazing tables) i fortami z poduszek, obok rosnącej mody na przytulne sypialnie w stylu hotelowym. Pokrewna fala "Hobby Hangs" potwierdza realny zamiar zakupu: kliknięcia w zestawy do malowania na imprezy wzrosły o 150 procent. Do zbudowania: cała noc w jednym pudełku. Pasujące skarpetki, dopracowane nocne przekąski, gra karciana i prosty poradnik dla gospodarza, wysłane pod drzwi na tydzień między świętami a Sylwestrem, kiedy nikt nie chce wstawać z kanapy.
+
+📎 Dodatkowo: świąteczny wstęp z podziękowaniem za czytanie newslettera w Boże Narodzenie i zamknięcie serii 12 dni Shipmas. W stopce quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser jako współzałożyciela.
+
+---
+🔍 Moja diagnoza:
+
+Pomysł dnia to rekrutacja, ale mechanizm pasuje do Ciebie z obu stron stołu. Po stronie Studio F: studio food co chwilę szuka montażystów, retuszerów i ludzi od AI do kolejnych kampanii. Zamiast portfolio i rozmowy daj kandydatowi 45 minut na prawdziwe zadanie z dozwolonym AI, na przykład oczyszczenie jednego ujęcia z okruchów i odblasków albo zmontowanie 15 sekund pod muzykę z gotowych materiałów. Widać od razu, kto umie kierować Higgsfieldem czy narzędziami do retuszu, a kto tylko klika. Możesz to zaproponować Studio F jako swoją usługę: przygotowanie i ocena takiego zadania dla nowych współpracowników, bo online i montaż pod muzykę to Twoja najmocniejsza strona.
+
+Po drugiej stronie stołu, jako freelancer ARTMAKESENSESTUDIO: sam zaproponuj klientom płatną próbkę zamiast darmowego testu. "45 minut, jedno ujęcie, stała cena" to dokładnie ta logika i od razu ucina prośby o darmową pracę na próbę.
+
+Dla Video Audit to wzór formatu: audyt w stałym czasie, z gotowymi pytaniami do rozmowy na żywo z klientem. Zapisz sobie 5 pytań, które zadajesz zawsze po przejrzeniu filmów marki, i dołącz je do raportu jako agendę rozmowy.
+
+Trend z piżama party to temat dla Studio F i jego klientów food: "nocne przekąski", deski do dzielenia się i wieczory w domu to gotowy motyw na styczniowe i lutowe kampanie marek przekąsek, napojów i słodyczy. Przygotuj jedną planszę z pomysłem na sesję "night in" (ciepłe światło lampki, koc, ręce sięgające po przekąski, ujęcie z góry na deskę) i wyślij ją do Studio F jako propozycję na początek roku, zanim zrobią to inni.
+
+Dla Cosmic Cowboy: odcinek jako wieczór w kosmicznym forcie z poduszek, z muzyką do słuchania nocą. To format "na wspólne oglądanie", który wpisuje się w ten trend i daje powód do udostępnienia znajomym.
