@@ -4366,3 +4366,33 @@ Dla Video Audit to wzór formatu: audyt w stałym czasie, z gotowymi pytaniami d
 Trend z piżama party to temat dla Studio F i jego klientów food: "nocne przekąski", deski do dzielenia się i wieczory w domu to gotowy motyw na styczniowe i lutowe kampanie marek przekąsek, napojów i słodyczy. Przygotuj jedną planszę z pomysłem na sesję "night in" (ciepłe światło lampki, koc, ręce sięgające po przekąski, ujęcie z góry na deskę) i wyślij ją do Studio F jako propozycję na początek roku, zanim zrobią to inni.
 
 Dla Cosmic Cowboy: odcinek jako wieczór w kosmicznym forcie z poduszek, z muzyką do słuchania nocą. To format "na wspólne oglądanie", który wpisuje się w ten trend i daje powód do udostępnienia znajomym.
+
+
+---
+
+📅 GOOD MORNING - 26 grudnia 2026
+
+💡 Ochroniarz przed oszustwami dla rodziców: bramka, która sprawdza każdy mail, SMS i telefon, zanim dotrze do starszej osoby
+Oszustwa z użyciem AI dostały własny rozdział w rocznym raporcie FBI o przestępczości. Cyberprzestępczość wymierzona w starszych Amerykanów sięgnęła 7,7 miliarda dolarów rocznie (dane FBI IC3). Klony głosu są już na tyle dobre, że dają się na nie nabrać nawet dorośli, a eksperci radzą rodzinom ustalić tajne hasło bezpieczeństwa, żeby mama wiedziała, że panikujący telefon to naprawdę dziecko. Zwykłe filtry spamu nie zostały do tego zbudowane. Pomysł: strażnik, który przesiewa wszystkie maile, wiadomości i połączenia do rodziców. Fałszywy link "przesyłka czeka" zostaje po cichu zablokowany, podszywający się telefon z ubezpieczalni w ogóle nie dzwoni, a gdy sklonowany głos syna prosi o przelew, rozmowa zostaje zatrzymana, a dziecko dostaje powiadomienie z opisem, co się stało i dlaczego. Jeśli i tak jesteś rodzinnym informatykiem, zbuduj produkt, który chciałbyś dać własnym rodzicom.
+
+🛠️ Taktyka dnia: odbuduj to, za czym ludzie tęsknią
+Ktoś tak tęsknił za starą drewnianą półką na książki z iPada, że ją odtworzył: aplikacja otwiera książki, które już masz, i ustawia je z powrotem na półce, która wygląda jak prawdziwa półka. Nowy model Astra 6.3 wywołał w święta falę takich małych projektów. Wybierz coś, czego Ci brakuje, i zrób to jeszcze raz, ktoś inny też za tym tęskni.
+
+📎 Dodatkowo: wstęp o tym, że za dekadę ludzie będą dziedziczyć oprogramowanie po rodzicach, tak jak pudełko z przepisami (rodzinna aplikacja z przepisami mamy, panel finansowy taty, gra z rodzinnymi żartami), i zachęta, żeby zrobić coś małego, póki wszyscy są w jednym domu. W stopce życzenia na Boxing Day, quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Sam pomysł dnia to cyberbezpieczeństwo i telekomunikacja, czyli nie Twoje podwórko, nie buduj tego. Ale temat jest dla Ciebie mocny z innej strony: klonowanie głosu i twarzy to dokładnie narzędzia, którymi pracujesz w Higgsfield. Rozumiesz od środka, jak powstaje fałszywe wideo i głos, a to rzadka wiedza.
+
+Dla ARTMAKESENSESTUDIO: krótka seria rolek "Tak wygląda podróbka" na Instagramie. Nagrywasz siebie, robisz w Higgsfield klon głosu i twarzy, puszczasz obok siebie i pokazujesz 3 rzeczy, po których widać fałszywkę (oczy, zęby przy mowie, oddech w dźwięku). To jest kawa na ławę, edukacyjne, łatwe do udostępnienia rodzicom, a przy okazji pokazuje, że znasz AI wideo lepiej niż inni filmowcy. Dobry magnes na klientów, którzy chcą treści z AI, ale boją się, że wyjdzie sztucznie.
+
+Dla Video Audit: dodaj do audytu jeden punkt "ryzyko podszywania się". Marki, które pokazują twarz założyciela albo lektora w filmach, mogą zostać sklonowane w fałszywej reklamie. Jedno zdanie w raporcie plus rekomendacja (znak wodny, stały format otwarcia, oficjalne kanały w opisie) podnosi wartość audytu i odróżnia go od zwykłej oceny montażu.
+
+Dla Studio F: food to częsty cel fałszywych konkursów i podrobionych reklam z "darmowymi produktami". Zaproponuj im krótki szablon wideo dla klientów food "tak wygląda nasz prawdziwy konkurs", w ich stylu, do szybkiego użycia, gdy pojawi się fałszywka. Mała rzecz, ale pokazuje, że myślisz o marce klienta szerzej niż o jednym spocie.
+
+Taktyka dnia i wstęp o dziedziczonym oprogramowaniu łączą się w jeden pomysł na produkt: rodzinne archiwum wideo. Zrób dla siebie prostą stronę z rodzinnymi nagraniami i przepisami, zbudowaną z Claude, a potem sprzedawaj to jako pakiet "film rodzinny plus prywatna strona" na prezent. Twoja kamera dokumentalna, montaż pod muzykę i budowanie historii to dokładnie to, czego taki produkt potrzebuje.
+
+Dla Cosmic Cowboy: nostalgia z półki na książki to dobry motyw odcinka. Kosmiczny kowboj znajduje na opuszczonej stacji starą półkę z płytami i odtwarza utwory, za którymi tęskni. Format "rzeczy, których już nie ma" dobrze się udostępnia.
+
+Dla Quote Buildera: z dzisiejszego maila wynika jedno, ludzie kupują produkty, które twórca zbudował najpierw dla siebie. Używaj kalkulatora we własnych wycenach przez miesiąc i pokazuj to w rolkach, zanim zaczniesz go sprzedawać.
