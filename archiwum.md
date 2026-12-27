@@ -4396,3 +4396,31 @@ Taktyka dnia i wstęp o dziedziczonym oprogramowaniu łączą się w jeden pomys
 Dla Cosmic Cowboy: nostalgia z półki na książki to dobry motyw odcinka. Kosmiczny kowboj znajduje na opuszczonej stacji starą półkę z płytami i odtwarza utwory, za którymi tęskni. Format "rzeczy, których już nie ma" dobrze się udostępnia.
 
 Dla Quote Buildera: z dzisiejszego maila wynika jedno, ludzie kupują produkty, które twórca zbudował najpierw dla siebie. Używaj kalkulatora we własnych wycenach przez miesiąc i pokazuj to w rolkach, zanim zaczniesz go sprzedawać.
+
+
+---
+
+📅 GOOD MORNING - 27 grudnia 2026
+
+💡 Przegląd techniczny dla aplikacji zbudowanych z AI: raport prostym językiem, co jest podłączone, co marnuje pieniądze i co zepsuje się pierwsze
+Tysiące założycieli mają dziś działające aplikacje, których sami nie potrafią wyjaśnić. Tracker Georgia Tech pokazuje, że wiele aplikacji zbudowanych "na vibe" stoi w sieci z otwartymi drzwiami. Jeden założyciel spędził miesiące nad aplikacją, a potem nie mógł dodać niczego bez psucia reszty. Sprzątanie po robotach ma już swoje cenniki. Pomysł: przegląd jak przy kupnie domu, tylko dla aplikacji. Właściciel podłącza repozytorium z GitHuba i dostaje jednostronicowy raport po ludzku: co jest z czym połączone, co niepotrzebnie kosztuje i co padnie jako pierwsze. Mechanik od utrzymania oprogramowania zrobionego z AI.
+
+🛠️ Taktyka dnia: 6 słów, które mogą podwoić Twoje $$$
+Przestań pisać "chciałem tylko zapytać, co słychać". Kiedy ktoś milknie, takie przypomnienie nie daje mu żadnego powodu do odpowiedzi. Albo dodaj wartość, albo daj mu prosty sposób na zamknięcie sprawy. Były negocjator FBI Chris Voss poleca jedno pytanie: "Have you given up on this?" (czy zrezygnowałeś z tego?). Ludzie nie lubią mówić "nie", więc znikają. To pytanie odwraca psychologię: milczenie zaczyna wyglądać jak rezygnacja, a odpowiedź "nie, nadal jestem zainteresowany" jest bezpieczna. Wersja na koniec roku: poproś AI o wyciągnięcie wszystkich wątków z 2026, w których ostatnia wiadomość była Twoja, i wyślij: "Zamykam zaległe sprawy przed 2027. Mam to usunąć?". Wyślij trzy takie w tym tygodniu. Odpowiedzi pewnie przyjdą w styczniu i to w porządku.
+
+📎 Dodatkowo: wstęp o noworocznych postanowieniach w wersji z AI, czyli prompt "przejrzyj wszystko, o co Cię prosiłem przez ostatnie miesiące, znajdź powtarzające się prośby i zamień każdą w narzędzie albo skill na 2027, żeby następnym razem wystarczyło jedno zdanie zamiast dziesięciu", plus pomysł ustawienia cyklicznego przypomnienia o postępach. W stopce niedzielny akcent, quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Pomysł dnia to dokładnie ten sam model biznesowy co Twój Video Audit, tylko w innej branży: właściciel coś ma, nie rozumie, co w tym siedzi, płaci za jednostronicowy raport prostym językiem. To mocne potwierdzenie formatu. Weź z niego trzy rzeczy do Video Audit: raport ma jedną stronę, ma trzy stałe sekcje (u nich "co jest podłączone, co marnuje pieniądze, co zepsuje się pierwsze") i zero żargonu. U Ciebie to może być "co działa w Twoich filmach, na co wydajesz za dużo, co traci widzów w pierwszych 3 sekundach". Jedna strona, trzy nagłówki, zawsze tak samo. Klient wie, co kupuje, zanim zapłaci.
+
+Dla Quote Buildera: sam jesteś teraz w tej grupie docelowej, budujesz z Claude. Zanim pokażesz kalkulator komukolwiek, zrób sobie taki przegląd sam. Poproś Claude o raport po ludzku dla swojego repozytorium: co jest z czym połączone, gdzie są klucze i hasła, co się wysypie, gdy dodasz nową funkcję. Godzina pracy, a oszczędza wstydu przy pierwszym kliencie, który wpisze swoje stawki.
+
+Taktyka dnia to najprostsza rzecz do zrobienia jeszcze w tym tygodniu dla ARTMAKESENSESTUDIO. Przejrzyj w Gmailu wątki z 2026, gdzie Twoja wycena albo oferta została bez odpowiedzi. Wybierz trzy i wyślij po polsku: "Zamykam sprawy przed nowym rokiem. Czy temat filmu jest jeszcze aktualny, czy mogę go odłożyć?". Krótko, bez przepraszania, bez "chciałem tylko zapytać". Klienci z wideo często znikają nie dlatego, że im się nie podoba, tylko dlatego, że budżet utknął u szefa. To zdanie daje im łatwy powrót w styczniu, kiedy budżety się otwierają.
+
+Dla Studio F: to samo zdanie działa na ich zastygłe briefy. Jeśli masz od nich tematy, które "miały wrócić", zapytaj o nie wprost przed świętami noworocznymi. Styczeń w food to start kampanii na nowe produkty, więc lepiej, żeby te projekty wróciły do Ciebie, a nie do kogoś, kto akurat napisał pierwszy.
+
+Wstęp z promptem o powtarzających się prośbach to gotowe zadanie dla Ciebie w Claude. Wpisz go w swoim projekcie i zobacz, co wraca najczęściej: wyceny, opisy ujęć, prompty do Higgsfield, odpowiedzi klientom. Każda z tych rzeczy może stać się skillem, a kilka z nich to od razu materiał na płatny produkt cyfrowy dla innych filmowców, na przykład paczka gotowych skilli do pracy wideo z AI.
+
+Dla Cosmic Cowboy: "mechanik od statku zbudowanego przez roboty" to fajny wątek fabularny. Kowboj dostaje statek złożony przez AI, który działa, ale nikt nie wie jak, i w odcinku szuka, co zepsuje się pierwsze. Dobry pretekst do humoru i muzyki z usterkami w tle.
