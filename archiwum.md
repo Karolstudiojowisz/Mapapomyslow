@@ -4424,3 +4424,31 @@ Dla Studio F: to samo zdanie działa na ich zastygłe briefy. Jeśli masz od nic
 Wstęp z promptem o powtarzających się prośbach to gotowe zadanie dla Ciebie w Claude. Wpisz go w swoim projekcie i zobacz, co wraca najczęściej: wyceny, opisy ujęć, prompty do Higgsfield, odpowiedzi klientom. Każda z tych rzeczy może stać się skillem, a kilka z nich to od razu materiał na płatny produkt cyfrowy dla innych filmowców, na przykład paczka gotowych skilli do pracy wideo z AI.
 
 Dla Cosmic Cowboy: "mechanik od statku zbudowanego przez roboty" to fajny wątek fabularny. Kowboj dostaje statek złożony przez AI, który działa, ale nikt nie wie jak, i w odcinku szuka, co zepsuje się pierwsze. Dobry pretekst do humoru i muzyki z usterkami w tle.
+
+
+---
+
+📅 GOOD MORNING - 28 grudnia 2026
+
+💡 Planer posiłków dla osób na GLP-1, ustawiony pod dzień zastrzyku: tydzień jedzenia, który sam dopasowuje się do apetytu
+Medicare zaczął refundować leki GLP-1 za 50 dolarów miesięcznie i w 2 miesiące zapisało się 600 tysięcy seniorów. Gallup podaje, że w 2026 roku 11% dorosłych Amerykanów bierze GLP-1 na odchudzanie, wobec 3% w 2024, czyli prawie 4 razy więcej w dwa lata. Miliony ludzi mają receptę i zero planu, co jeść. Przy cotygodniowym zastrzyku apetyt się waha: zaraz po zastrzyku jedzenie odpycha, a ciężkie posiłki wywołują mdłości, kilka dni później głód wraca. Zwykłe aplikacje dietetyczne traktują każdy dzień tak samo. Pomysł: planer zsynchronizowany z dniem zastrzyku. Wybierasz dzień raz i cały tydzień się dopasowuje: dni 1 do 3 to małe, delikatne, wysokobiałkowe posiłki, dni 5 do 7 większe talerze z błonnikiem. Po każdym posiłku oceniasz, jak się czułeś, a aplikacja uczy się, co Ci służy. Lekarze ostrzegają przed utratą mięśni przy zbyt małej ilości białka, a duże firmy już gonią tych klientów: Conagra i Nestle sprzedają dania oznaczone jako "GLP-1", a Chipotle dodało menu białkowe w małych kubkach dla mniejszych apetytów.
+
+🌍 Trend: dzieci znowu dostają telefony stacjonarne
+Domowy telefon wraca. Szkoła w Los Angeles dała go każdemu uczniowi, żeby pomóc rodzicom odsunąć moment kupna smartfona. W Wielkiej Brytanii inny zespół zbudował własny, a marek jest już tyle, że Forbes robi ich ranking. Autor uważa, że 2027 to rok mieszania świata cyfrowego z realnym i wyraźnego zwrotu w stronę produktów analogowych.
+
+📎 Dodatkowo: wstęp o tym, że 2026 był rokiem osobistego agenta AI, a 2027 będzie rokiem agentów, które rozmawiają ze sobą. Muse od Meta uruchomiło Muse Network (Twój agent łączy się z agentem znajomego, Ty decydujesz, co udostępniasz), a Grokbot wszedł do grupowych czatów w iMessage z przekazywaniem rozmów między botami. Pytanie na 2027: jak agent klienta znajdzie Twój produkt, użyje go i poleci agentom znajomych. W stopce: tydzień "zawieszenia" między świętami jako dobry moment na prototyp, quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Aplikacji dietetycznej nie buduj, to zdrowie i odpowiedzialność medyczna, nie Twoje pole. Ale ten mail jest jednym z najbardziej "foodowych" od dawna i najwięcej z niego wyciągnie Studio F. Rynek jedzenia dzieli się właśnie na nową grupę klientów: ludzi z małym apetytem, którzy szukają białka w małej porcji. Conagra, Nestle i Chipotle już robią pod nich produkty, a w Polsce to samo zacznie się w 2027. Każda taka linia produktów potrzebuje nowego języka wizualnego: mała porcja, która wygląda na pełnowartościową, a nie na karę.
+
+Dla Studio F: przygotuj na styczeń jednostronicową propozycję "mała porcja, duży apetyt na kadr". Trzy rzeczy do pokazania klientom food: jak filmować małą porcję, żeby nie wyglądała na pustą (bliżej, niski kąt, makro tekstury, krótka głębia ostrości), jak pokazać białko bez napisów (przekrój, sprężystość, para), i jak zrobić z małego kubka bohatera kadru jak z burgera. Do tego jedno testowe ujęcie w Higgsfield z gotowym daniem w małym naczyniu. To daje Studio F gotowy pomysł na pitch do marek, które w 2027 wypuszczą linie "high protein, small portion".
+
+Dla Video Audit: dodaj punkt dla marek food "czy Twój produkt mówi do nowych grup klientów". Jeśli marka ma produkt wysokobiałkowy albo porcjowany, a w filmach pokazuje tylko wielkie talerze i rodzinne obiady, to traci tę grupę. Jedno zdanie diagnozy i jedna rekomendacja ujęcia, bardzo konkretne i łatwe do sprzedania.
+
+Trend z telefonami stacjonarnymi to paliwo dla ARTMAKESENSESTUDIO i Twojego Instagrama. Powrót do analogu w 2027 pasuje do kamery dokumentalnej i materiału z podróży. Zrób rolkę "nagrane bez telefonu": ujęcia z prawdziwej kamery, z ziarnem, z dźwiękiem otoczenia, krótki tekst na ekranie "prawdziwe miejsce, prawdziwa kamera, zero AI". Kawa na ławę, a jednocześnie odróżnia Cię od zalewu generowanych klipów. Klientom możesz to potem sprzedawać jako styl "analogowy dokument" do filmów o marce.
+
+Wstęp o agentach, które rozmawiają ze sobą, dotyczy Quote Buildera. Pomyśl już teraz, jak agent klienta mógłby poprosić o wycenę: prosty formularz lub link z parametrami (dni zdjęciowe, montaż, liczba wersji), który zwraca czytelną wycenę. Jeśli kalkulator da się wywołać jednym linkiem z gotowymi danymi, łatwiej go podpiąć pod czyjegoś asystenta i polecić dalej. Mała rzecz w kodzie, duża przewaga na 2027.
+
+Dla Cosmic Cowboy: stary telefon na tarczę to świetny rekwizyt. Kowboj dostaje połączenie z innej planety na analogowym aparacie, bo cyfrowa sieć padła. Dzwonek telefonu jako motyw muzyczny utworu i dobre zakończenie odcinka.
