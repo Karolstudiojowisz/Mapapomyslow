@@ -4452,3 +4452,29 @@ Trend z telefonami stacjonarnymi to paliwo dla ARTMAKESENSESTUDIO i Twojego Inst
 Wstęp o agentach, które rozmawiają ze sobą, dotyczy Quote Buildera. Pomyśl już teraz, jak agent klienta mógłby poprosić o wycenę: prosty formularz lub link z parametrami (dni zdjęciowe, montaż, liczba wersji), który zwraca czytelną wycenę. Jeśli kalkulator da się wywołać jednym linkiem z gotowymi danymi, łatwiej go podpiąć pod czyjegoś asystenta i polecić dalej. Mała rzecz w kodzie, duża przewaga na 2027.
 
 Dla Cosmic Cowboy: stary telefon na tarczę to świetny rekwizyt. Kowboj dostaje połączenie z innej planety na analogowym aparacie, bo cyfrowa sieć padła. Dzwonek telefonu jako motyw muzyczny utworu i dobre zakończenie odcinka.
+
+
+---
+
+📅 GOOD MORNING - 29 grudnia 2026
+
+💡 Broker danych z pracy fachowców: płać hydraulikom i elektrykom za nagrywanie zwykłej zmiany w okularach z kamerą, sprzedawaj materiał firmom od robotów
+Roboty humanoidalne uczą się codziennych zadań z prawdziwych nagrań rąk przy pracy. Jeden startup już rozdaje darmowe wizyty hydraulików i serwisantów klimatyzacji tylko po to, żeby sfilmować robotę. Pomysł: marketplace, który płaci fachowcom za noszenie inteligentnych okularów na normalnych zmianach, rozmywa twarze i tablice rejestracyjne i sprzedaje opisane nagrania z perspektywy pierwszej osoby (POV) zespołom robotyki. Fachowiec dorabia na zmianach, które i tak przepracuje. Laboratoria płacą abonament (1 000 dolarów miesięcznie) albo licencję na zbiór danych na zamówienie (od 15 000 dolarów). Dlaczego teraz: według Bank of America w 2026 roku wysyłka humanoidów rośnie 4,5 raza (z 20 tysięcy do 90 tysięcy) i każdy z nich potrzebuje danych o pracy rąk. Workstream AI właśnie uruchomił laboratorium danych robotycznych, które od stycznia chce zbierać 100 tysięcy godzin nagrań pracowników miesięcznie.
+
+🌍 Trend: tarcie to nowy luksus
+Przez kilkanaście lat wszystko przyspieszaliśmy, teraz ludzie płacą, żeby zwolnić. Phos (14,99 dolara jednorazowo) zmienia Maca w komputer w stylu e-papieru: skala szarości, matowe ziarno, ciepłe i czerwone tryby nocne i 10 minut odczekania przed odblokowaniem zablokowanych aplikacji. Pushscroll przekroczył milion dolarów w pierwszym roku, każąc robić pompki przed kamerą za minuty scrollowania. one sec wymusza oddech przed otwarciem uzależniającej aplikacji (57% mniej otwarć), Brick sprzedaje fizyczny krążek za 59 dolarów do blokowania telefonu, a Opal doszedł do 10 milionów dolarów rocznych przychodów. Przez dekadę zarabiało się na usuwaniu tarcia, w 2027 są realne pieniądze w dokładaniu go z powrotem.
+
+📎 Dodatkowo: wstęp o tym, że prawie co czwarty Amerykanin w wieku 18 do 24 lat zakłada teraz firmę (23,6% według raportu GEM z Babson), a w najbliższych latach ponad 5 milionów firm zmieni właściciela, więc można też kupić gotowy biznes. W stopce: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Marketplace dla fachowców to nie Twoja gra, ale sam towar jest Twój: dobrze nagrane, czyste ujęcia rąk przy pracy z perspektywy pierwszej osoby. To jest dokładnie to, co robisz od lat jako operator dokumentalny i przy foodzie. Różnica jest taka, że robotyka nie płaci za ładny kadr, tylko za ciągłość, stałą perspektywę, dobre światło na dłoniach i opis, co się dzieje w każdej sekundzie. Te firmy szybko dojdą do kuchni, bo roboty kuchenne potrzebują nagrań krojenia, nakładania i sprzątania.
+
+Dla Studio F: zapytaj w styczniu, czy w kontraktach z markami jest coś o prawach do surowego materiału z planu. Na każdym planie powstają godziny ujęć rąk przy jedzeniu, które dziś lądują na dysku i nikt ich nie używa. Nie sprzedawaj niczego klienta bez zgody, ale jako pomysł dla studia to nowa linia przychodu: "dodatkowa kamera POV na rękach kucharza" przy każdym planie, z prawami ustalonymi z góry. Ty możesz to zaproponować i obsługiwać jako operator.
+
+Dla ARTMAKESENSESTUDIO: zrób jedno testowe nagranie kamerą na głowie lub klatce, 20 minut gotowania jednego dania w domu, bez cięć, z równym światłem. Potem rozmyj twarz i opisz w arkuszu, co się dzieje co 10 sekund. Masz próbkę i wiesz, ile czasu zajmuje opis. Z taką próbką możesz napisać do jednego zespołu robotyki albo do brokera danych i zapytać o stawkę za godzinę. Jeśli wróci konkretna liczba, wpisz ją do Quote Buildera jako nowy typ zlecenia: "nagrania szkoleniowe dla AI", z ceną za godzinę materiału i osobną za opis.
+
+Dla Video Audit: punkt "czy Twój surowy materiał ma wartość poza reklamą". Marka food, która ma archiwum ujęć z produkcji, może je zlicencjonować albo użyć do szkoleń. Jedno zdanie diagnozy i jedna rekomendacja, co nagrywać dodatkowo przy następnym planie.
+
+Trend z tarciem pasuje do Cosmic Cowboy i do Twojego Instagrama. Ludzie płacą za zwolnienie, więc długie ujęcie bez cięć, ziarno, cisza i muzyka, która się rozwija, to nie słabość, tylko towar. Zrób rolkę "jedno ujęcie, zero cięć" z podróży, z napisem na początku "zatrzymaj się na 30 sekund". W Cosmic Cowboy kowboj może mieć rytuał przed skokiem przez kosmos: zanim odpali silnik, musi zagrać jeden utwór do końca. Ten rytuał to motyw odcinka i dobre otwarcie każdego kolejnego.
