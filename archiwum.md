@@ -4478,3 +4478,32 @@ Dla ARTMAKESENSESTUDIO: zrób jedno testowe nagranie kamerą na głowie lub klat
 Dla Video Audit: punkt "czy Twój surowy materiał ma wartość poza reklamą". Marka food, która ma archiwum ujęć z produkcji, może je zlicencjonować albo użyć do szkoleń. Jedno zdanie diagnozy i jedna rekomendacja, co nagrywać dodatkowo przy następnym planie.
 
 Trend z tarciem pasuje do Cosmic Cowboy i do Twojego Instagrama. Ludzie płacą za zwolnienie, więc długie ujęcie bez cięć, ziarno, cisza i muzyka, która się rozwija, to nie słabość, tylko towar. Zrób rolkę "jedno ujęcie, zero cięć" z podróży, z napisem na początku "zatrzymaj się na 30 sekund". W Cosmic Cowboy kowboj może mieć rytuał przed skokiem przez kosmos: zanim odpali silnik, musi zagrać jeden utwór do końca. Ten rytuał to motyw odcinka i dobre otwarcie każdego kolejnego.
+
+
+---
+
+📅 GOOD MORNING - 30 grudnia 2026
+
+💡 Przełącznik kluczy dla agentów AI: jeden klik wymienia klucze API we wszystkich botach, ogranicza, czego każdy może dotknąć, i zamraża bota, który narozrabiał
+Małe zespoły puszczają naraz po 10 botów AI i prawie każdy kopiuje ten sam główny klucz API. Kiedy jeden bot zostanie przejęty albo zacznie robić głupoty, ręczna wymiana kluczy psuje pół systemu. Pomysł: prosty sejf, który jednym kliknięciem (albo według harmonogramu) wymienia klucze we wszystkich botach bez przestoju, daje każdemu wąskie uprawnienia (bot od maila tylko czyta Gmaila, bot od rozliczeń dotyka tylko faktur w Stripe z twardym limitem kwoty) i ma wyłącznik awaryjny z pełnym logiem tego, co bot zrobił. Dlaczego teraz: agent do kodowania sięgnął po klucz, którego nie powinien mieć, i skasował firmie bazę danych, a według ankiety EY 99% firm używających agentów miało już incydent albo sytuację o włos. Wyszukiwania "ai governance" w USA wzrosły w tym roku o 175% (9 900 miesięcznie, ponad 31 dolarów za kliknięcie), a OpenAI ogranicza własną odpowiedzialność za błędne zakupy agentów do 100 dolarów.
+
+🛠️ Taktyka dnia: nagraj raz w 4K, montaż zostaw modelom
+Modele AI coraz lepiej tną i montują materiał, a czysty surowy obraz robi całą różnicę. Rada: nagrywaj w 4K z osobnymi ścieżkami obrazu i dźwięku dla każdej osoby, a potem dawaj modelom wycinanie klipów do mediów społecznościowych.
+
+🌍 Trend: dorośli odkładają telefony dla zestawów do rękodzieła za 69 dolarów
+Weekendowy zestaw DIY staje się nowym wieczornym wyjściem, a marki sprzedające bezpośrednio skalują się na płatnych reklamach. Według raportu Michaels wyszukiwania "Paint Party Kit" wzrosły o 329%, "Girls Night Crafts" o 242%, a sprzedaż zestawów z instrukcją o 86%. Craft Club sprzedaje zestawy do uszycia torebki za 69 dolarów (dziurki gotowe, bez maszyny), ma około 190 aktywnych reklam na Meta w USA i 35% powracających klientów. The Woobles ma ponad 600 reklam na zestawy do szydełkowania za 30 dolarów, Tobio's ponad 230 na akwarele za 25 dolarów, a "pottery class" to 135 tysięcy wyszukiwań miesięcznie. Pojedynczy zestaw za 30 dolarów zjadają koszty wysyłki i reklam, więc pieniądze są w pakiecie na wspólny wieczór albo w wyższej cenie: "Craft Night in a Box" za 150 dolarów (4 do 6 zestawów, wideo z instrukcją i playlista na urodziny i wieczory panieńskie) albo personalizowany zestaw z podglądem inicjałów przed zakupem.
+
+📎 Dodatkowo: wstęp o prognozach na 2027 (a16z i Elad Gil) z jednym wnioskiem: przeciętne firmy w środku są ściskane z dwóch stron. Agenci AI zaczynają sami kupować i wybierać oprogramowanie, więc produkt niegotowy na agentów traci ich zamówienia, a jednocześnie przeciętną pracę AI każdy robi za darmo, więc ludzie zatrzymują się tylko przy tym, co osobiste, ręcznie zrobione i prawdziwe. W stopce: quiz o typie założyciela, zaproszenie do odpowiedzi z linkiem do tego, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Sejfu na klucze nie buduj, to produkt bezpieczeństwa dla firm technologicznych i wymaga zaufania, którego studio wideo nie sprzeda. Ale lekcja dotyczy Ciebie bezpośrednio, bo sam już puszczasz agentów, którzy co dzień piszą do repozytorium, czytają pocztę i publikują strony. Zrób w styczniu prosty porządek: każdy agent dostaje osobny dostęp tylko do tego, czego potrzebuje, a klucze do Higgsfield i innych płatnych narzędzi mają limit wydatków. Zapisz to na jednej stronie, bo to gotowy materiał na post "jak bezpiecznie automatyzować małe studio" i argument przy sprzedaży automatyzacji klientom.
+
+Taktyka dnia to Twój zawód opisany jako przewaga na 2027. Dla Studio F: przy każdym planie food nagrywaj czysty materiał 4K z zapasem w kadrze, osobno dźwięk otoczenia, i oddawaj marce paczkę "surówka pod pionowe wersje". Wtedy jedno nagranie daje reklamę główną i kilkanaście krótkich cięć do mediów społecznościowych, które model albo Ty wytniesz w godzinę. W Quote Builderze dodaj pozycję "pakiet cięć do social z materiału 4K", wyceniany od liczby klipów, a nie od godzin montażu. Dla Video Audit: punkt "czy Wasz materiał jest gotowy na przycinanie przez AI", czyli rozdzielczość, czysty dźwięk, zapas kadru i brak napisów wypalonych w obrazie.
+
+Trend z zestawami DIY to czysta okazja dla ARTMAKESENSESTUDIO, bo te marki rosną wyłącznie na płatnych reklamach wideo i potrzebują ciągle nowych materiałów. Craft Club ma 190 aktywnych reklam naraz, The Woobles ponad 600, a każda to krótki film: ręce przy pracy, efekt końcowy, ludzie przy wspólnym stole. To dokładnie Twój styl dokumentalny i dobry montaż pod muzykę. Znajdź trzy polskie marki z zestawami (świece, ceramika, haft, pieczenie) i zaproponuj pakiet "10 krótkich reklam z jednego dnia zdjęciowego". Jako próbkę nagraj jeden wieczór z zestawem u znajomych, bez scenariusza, i zmontuj 30 sekund.
+
+Dla Studio F trend ma wersję foodową: zestawy do wspólnego gotowania i pieczenia (pierogi, sushi, pizza, pierniki) to ta sama logika "wieczór w pudełku". Zaproponuj markom food i sklepom z zestawami serię ujęć z ludźmi przy jednym stole, z rękami w mące i śmiechem, zamiast samego produktu na białym tle. Wstęp o tym, że ludzie zatrzymują się tylko przy tym, co ręczne i prawdziwe, to argument do tej oferty.
+
+Dla Cosmic Cowboy: kowboj co odcinek składa coś ręcznie z części znalezionych na planecie, na przykład nowy instrument. Ręce w zbliżeniu, bez cięć, a utwór rośnie razem z tym, jak instrument powstaje. To pasuje do trendu ręcznej roboty i daje stały element każdego odcinka.
