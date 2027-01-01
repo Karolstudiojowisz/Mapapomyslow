@@ -4531,3 +4531,32 @@ Z dziesięciu trendów trzy są Twoje wprost. Punkt 1 (usługi AI dla małych fi
 Dla Studio F: trend 8 to argument przy każdej ofercie na 2027. Marki food zalewa jednakowe jedzenie z generatorów, więc studio, które ma swój rozpoznawalny styl zapisany w pliku i potrafi go przenieść na AI i na plan, wygrywa z tańszymi. Zaproponuj zbudowanie takiej "biblioteki stylu" dla jednego stałego klienta studia jako pilotaż: referencje światła, kadrów i ruchu kamery z dotychczasowych realizacji, opisane tak, żeby każdy generator trzymał się ich wyglądu. Dla food ma to też wersję z trendu 10: kolacje i wspólne gotowanie jako tło reklam zamiast pustego stołu.
 
 Dla Cosmic Cowboy: zakłady autora na 2027 to gotowy motyw sezonu. Kowboj może wylądować na planecie, gdzie wszyscy przestali patrzeć w ekrany i spotykają się tylko na nocnym biegu przez pustynię, a on gra im muzykę na mecie. Liga biegowa w kosmosie, z tabelą wyników wyświetlaną na niebie, to scena, którą łatwo wygenerować i która daje rytm do montażu pod muzykę.
+
+
+---
+
+📅 GOOD MORNING - 1 stycznia 2027
+
+💡 Kluby hobbystyczne dla dorosłych, którzy chcą poznać przyjaciół: stałe 6-tygodniowe cykle w lokalnych pracowniach w martwe wieczory tygodnia
+Poznanie przyjaciół w nowym mieście jest dziwnie trudne. Połowa pokolenia Z czuje się samotna w zwykły weekend, a jednorazowe zajęcia się nie sprawdzają, bo po pierwszym tygodniu wszyscy się rozchodzą. Ludzie już kupują pojedyncze bilety tylko po to, żeby poznać obcych. Pomysł: połącz lokalne pracownie z ich pustymi wieczorami w tygodniu i prowadź stałe 6-tygodniowe kluby: ta sama ósemka początkujących co tydzień (od 129 do 299 dolarów za sezon), ceramika, gotowanie, fotografia analogowa. W piątym tygodniu jedno spotkanie bez prowadzącego, żeby ludzie naprawdę zostali znajomymi. Start: wypełnij osiem miejsc przez subreddit dla nowych mieszkańców miasta, ze Stripe i czatem grupowym. Kiedy się wyprzeda, zamień listę oczekujących, przypomnienia SMS i kontakty po zajęciach w oprogramowanie, za które pracownie płacą miesięcznie (od 49 do 299 dolarów plus prowizja od rezerwacji). W temacie maila wzrost zainteresowania o 480%.
+
+🛠️ Taktyka dnia: format rolki z weekendowym prototypem (157 tysięcy polubień)
+Na profilu @askcatgpt na Instagramie 90-sekundowa rolka zebrała 4,1 miliona wyświetleń i 157 tysięcy polubień. Brat autorki przez weekend sfotografował każde ubranie, które ma, przepuścił zdjęcia przez ChatGPT, żeby wyglądały na wyprasowane i ułożone płasko, i wrzucił je do aplikacji zrobionej w Claude. Format do skopiowania: twarz do kamery, luźny hak na pięć słów ("Bruh, zobacz, co zrobił mój brat"), a potem od razu nagranie ekranu z prototypem. Ludzie wolą oglądać prawdziwe weekendowe projekty niż wypolerowane filmy premierowe.
+
+🌍 Hidden Niche: organizator szafy z wizytą domową i cyfrową garderobą
+Nikt nie chce fotografować stu koszul. Pomysł dodatkowy z tej samej rolki: człowiek przyjeżdża do domu i fotografuje całą garderobę (stała opłata, za którą ludzie już płacą profesjonalnym organizatorom), AI buduje z tego cyfrową szafę, a styliści płacą miesięczny abonament, żeby się do niej podłączyć i pracować z klientami. Autorka rolki napisała, że zainwestuje, jeśli ktoś to zbuduje.
+
+📎 Dodatkowo: noworoczny wstęp o tym, że małe rzeczy kumulują się każdego dnia: James Clear zaczął newsletter w formacie 1, 2, 3 i wysyłał go kilka razy w tygodniu, po trzech latach miał 200 tysięcy czytelników i kontrakt na książkę, która stała się bestsellerem (Atomic Habits). W stopce: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Klubów jako platformy nie buduj, ale sam format "ta sama ósemka przez 6 tygodni" to świetny plan zdjęciowy i produkt dla ARTMAKESENSESTUDIO. Każdy taki klub to gotowa historia z łukiem: obcy ludzie w pierwszym tygodniu, niezręczne rozmowy, a w szóstym śmiech przy wspólnym stole. Znajdź w styczniu jedną pracownię ceramiki albo szkołę gotowania, która prowadzi cykle, i zaproponuj im mini serię: po jednej rolce z każdego tygodnia plus film podsumowujący sezon. Pracownia dostaje materiał, którym sprzeda następny sezon, a Ty powtarzalne zlecenie. W Quote Builderze dodaj typ zlecenia "seria z cyklu zajęć" z ceną za odcinek i za film podsumowujący, z rabatem za cały sezon. Warsztaty fotografii analogowej to też naturalny teren dla Ciebie jako prowadzącego: cykl "filmuj podróż telefonem jak operator", ta sama ósemka przez 6 tygodni, na koniec wspólny pokaz.
+
+Dla Studio F: wersja food to kluby gotowania. Szkoły kulinarne i marki spożywcze szukają sposobu, żeby ludzie wracali, więc zaproponuj serię ujęć "ta sama grupa, sześć spotkań, jedno danie na tydzień", z rękami w mące i ludźmi, którzy się poznają. To reklama, która sprzedaje wspólnotę zamiast produktu na białym tle, i pasuje do trendu powrotu do offline z poprzednich dni.
+
+Taktyka dnia to instrukcja dla Twojego Instagrama na styczeń. Masz już weekendowe prototypy: Quote Builder, Mapę Pomysłów, automatyzacje z Claude. Nagraj rolkę według wzoru: twarz do kamery, pięć słów haka ("Zobacz, co zbudowałem w weekend"), potem od razu ekran z działającym narzędziem. Bez wstępu, bez logo, surowo. To też najtańszy test popytu na Quote Builder: jeśli w komentarzach ludzie pytają, gdzie to kupić, masz sygnał. Dla Video Audit: punkt "czy Wasze wideo za bardzo wygląda jak reklama", bo ten przykład pokazuje, że surowe nagranie ekranu wygrywa z wypolerowanym filmem.
+
+Hidden Niche z szafą to ciekawy pomysł z Twoim warsztatem w środku: fotografia produktowa płasko, czysty retusz i AI, która ujednolica wygląd. Sam tego nie zbudujesz jako aplikacji, ale usługa "cyfrowy katalog w jeden dzień" pasuje do ARTMAKESENSESTUDIO dla małych sklepów odzieżowych i butików: przyjeżdżasz, fotografujesz cały asortyment, AI wyrównuje tło i światło, klient dostaje gotowy katalog do sklepu internetowego. W Quote Builderze: cena za sztukę plus stała opłata za dojazd.
+
+Dla Cosmic Cowboy: klub sześciu spotkań to dobra struktura sezonu. Kowboj może co odcinek wracać do tej samej kosmicznej tawerny, gdzie ta sama grupa obcych istot uczy się razem grać na instrumentach, a w ostatnim odcinku dają wspólny koncert bez niego. Stałe postacie i rosnąca więź to powód, żeby widz wracał po kolejny odcinek.
