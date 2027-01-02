@@ -4560,3 +4560,29 @@ Taktyka dnia to instrukcja dla Twojego Instagrama na styczeń. Masz już weekend
 Hidden Niche z szafą to ciekawy pomysł z Twoim warsztatem w środku: fotografia produktowa płasko, czysty retusz i AI, która ujednolica wygląd. Sam tego nie zbudujesz jako aplikacji, ale usługa "cyfrowy katalog w jeden dzień" pasuje do ARTMAKESENSESTUDIO dla małych sklepów odzieżowych i butików: przyjeżdżasz, fotografujesz cały asortyment, AI wyrównuje tło i światło, klient dostaje gotowy katalog do sklepu internetowego. W Quote Builderze: cena za sztukę plus stała opłata za dojazd.
 
 Dla Cosmic Cowboy: klub sześciu spotkań to dobra struktura sezonu. Kowboj może co odcinek wracać do tej samej kosmicznej tawerny, gdzie ta sama grupa obcych istot uczy się razem grać na instrumentach, a w ostatnim odcinku dają wspólny koncert bez niego. Stałe postacie i rosnąca więź to powód, żeby widz wracał po kolejny odcinek.
+
+
+---
+
+📅 GOOD MORNING - 2 stycznia 2027
+
+💡 Aplikacja do wystawiania ubrań plus size: zdjęcie zamienia się w gotowe ogłoszenie z wymiarami, ceną i publikacją na kilku platformach jednym kliknięciem
+Styczniowe porządki w szafach i chudnięcie na lekach GLP-1 zostawiają miliony ludzi z dobrymi ubraniami, które już nie pasują. Większość z nich trafia do oddania albo do kosza, bo sfotografowanie, zmierzenie i wystawienie każdej sztuki zajmuje godziny. Pomysł: aplikacja stworzona dla sprzedawców ubrań plus size. Robisz zdjęcie sztuki i dostajesz gotowe ogłoszenie z dokładnymi wymiarami (talia, biust, długość nogawki) i sugerowaną ceną na podstawie sprzedanych podobnych rzeczy, publikacja na Poshmark i eBay jednym kliknięciem, a aplikacja sama odpowiada kupującym na pytania o rozmiar. Dlaczego teraz: sprzedaż używanych ubrań plus size na ThredUp wzrosła w tym roku o 17,4% (ponad 2,5 raza szybciej niż rozmiary S i M), a sieci H&M, Mango i Torrid ograniczają wieszaki plus size. W ankiecie Trimi wśród 737 użytkowników GLP-1 69% oddało ubrania, które przestały pasować, a tylko 28% je sprzedało. Profesjonalni sprzedawcy już płacą co miesiąc za narzędzia do wystawiania na wielu platformach, takie jak List Perfectly i Vendoo (27,1 tysiąca wyszukiwań miesięcznie). Start: 5 butików z odzieżą plus size z drugiej ręki płaci za próbę na jednym wieszaku, liczysz zaoszczędzone godziny na 100 sztuk, potem przejście na abonament zależny od liczby sztuk plus jednorazowy pakiet dla osób robiących porządki w szafie. W temacie maila wzrost zainteresowania o 236%.
+
+🛠️ Narzędzie dnia: Patchbay, pokój kontrolny dla agentów programujących
+Kilka sesji agentów naraz to frajda, dopóki nie zgubisz, który z nich utknął. Patchbay to darmowy lokalny panel dla Claude Code, Codex i OpenCode, który przypina na górze sesję czekającą na Twoją zgodę. Po kliknięciu w zadanie widać na żywo, jako graf, każdy podagent, wywołanie narzędzia i polecenie w terminalu. Narzędzie przegląda też stare sesje i wskazuje pracę, którą agenci ciągle powtarzają, żeby zamienić ją w stałą regułę.
+
+📎 Dodatkowo: wstęp zapowiada trend na 2027, czyli firmy, które na nowo myślą o gadżetach i odzieży firmowej (w temacie maila "swag o jakości modowej"), ale sama sekcja trendu nie pojawiła się w treści. Zakończenie: przymierz jedną rzecz z dna szafy i zostaw ją albo wystaw. W stopce: quiz o typie założyciela, zaproszenie do odpowiedzi z tym, co budujesz, i podłączenie agentów IdeaBrowser.
+
+---
+🔍 Moja diagnoza:
+
+Aplikacji nie buduj, to produkt dla sprzedawców odzieży i wymaga integracji z platformami. Ale jej najtrudniejsza część to zdjęcie, które sprzedaje, a to jest Twój warsztat: płaskie ujęcie, równe światło, czysty retusz. Dla ARTMAKESENSESTUDIO to rozwinięcie wczorajszej usługi "cyfrowy katalog w jeden dzień": butiki z drugiej ręki i komisy w Polsce (Vinted to tu główny rynek) mają wieszaki pełne towaru i nikogo do zdjęć. Zaproponuj jednemu lokalnemu komisowi dzień zdjęciowy na 100 sztuk: zdjęcia płasko, jedno krótkie wideo na modelu lub wieszaku do każdej lepszej rzeczy i ujednolicone tło przez AI. W Quote Builderze dodaj typ zlecenia "zdjęcia produktowe hurtem" z ceną za sztukę, progami od 50 i 100 sztuk oraz dopłatą za klip pionowy.
+
+Dla Studio F: mechanika "jedno zdjęcie daje gotowe ogłoszenie" ma wersję foodową. Restauracje i sklepy spożywcze mają ten sam problem z menu i katalogiem: dziesiątki pozycji, zero czasu na zdjęcia. Zaproponuj studiu pakiet "karta menu w jeden dzień": każde danie w jednym, powtarzalnym ustawieniu światła i kadru, a potem wersje do aplikacji dostaw, do menu i do social, przycięte automatycznie. To prosty, skalowalny produkt obok dużych reklam.
+
+Dla Video Audit: punkt "czy Wasze zdjęcia produktu odpowiadają na pytanie kupującego". Pomysł dnia pokazuje, że przy ubraniach sprzedaje wymiar i dopasowanie, a nie ładny kadr, więc w audycie sprawdzaj, czy wideo marki pokazuje skalę, fakturę i użycie, czy tylko estetykę.
+
+Narzędzie dnia dotyczy Ciebie wprost, bo sam puszczasz codziennie kilka zadań agentów. Sprawdź, czy Patchbay działa u Ciebie, a jeśli tak, przejrzyj nim stare sesje i zobacz, co agenci powtarzają, bo to gotowe kandydaty na skille. Nagranie ekranu z grafem agentów pracujących naraz to też dobra rolka "tak wygląda moje studio w 2027".
+
+Dla Cosmic Cowboy: kowboj trafia na planetę z kosmicznym pchlim targiem, gdzie każda rzecz ma swoją historię, a on wymienia stary strój z poprzedniego odcinka na nowy. Przymierzanie znalezionych rzeczy to lekka scena montowana pod muzykę i pretekst do zmiany wyglądu postaci w nowym sezonie.
